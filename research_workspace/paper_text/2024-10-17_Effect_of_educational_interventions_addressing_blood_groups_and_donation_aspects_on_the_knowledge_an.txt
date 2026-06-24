@@ -1,0 +1,782 @@
+Pak J Med Sci     November  2024    Vol. 40   No. 10      www.pjms.org.pk     2261
+1.	
+Nazish Saqlain, FCPS 
+	
+Associate Professor of Pathology,
+	
+Department of Hematology & Transfusion Medicine. 
+2.	
+Hafsa Habib, B.Sc 
+	
+Medical Laboratory Technologist,
+	
+Department of Hematology & Transfusion Medicine.
+3.	
+Shazia Riaz
+	
+Department of Pediatric Hematology/Oncology. 
+4.	
+Sidra Hareem, FCPS 
+	
+Assistant Professor of Pathology,
+	
+Department of Hematology & Transfusion Medicine. 
+1-4:	 University of Child Health Sciences (UCHS), 
+	
+The Children’s Hospital Lahore, Pakistan.
+	
+Correspondence:
+	
+Dr. Nazish Saqlain
+	
+University of Child Health Sciences (UCHS),
+	
+The Children’s Hospital, 
+	
+Lahore, Pakistan.
+	
+Email: nazish68@yahoo.com
+  *	 Received for Publication:	
+September 20, 2023
+  *	 Revision Received:	
+July 18, 2024
+  *	 Revision Accepted:	
+July 29, 2024
+INTRODUCTION
+	
+Blood donation is an essential aspect of healthcare 
+as it supplies hospitals and healthcare facilities with 
+a steady and safe blood inventory. Blood donation 
+drives raise awareness about the importance of 
+donating blood, encouraging individuals to contribute 
+to their communities.1 On average 118.5 million 
+blood donations are collected around the world each 
+year with only 38% donation rate in the developing 
+countries.2 Young adults of any population make 
+major pool of healthy blood donors. Luckily, we as 
+nation consist of large number of young people but 
+unfortunately, we lag behind in voluntary blood 
+donation. Approximately, annual blood collection is 
+three million units in Pakistan.3
+	 Shortage of blood, suboptimal donor care with poor 
+retention, high number of directed blood donations, 
+inadequate 
+components 
+preparation, 
+fragmented 
+transfusion traceability & reactions reporting are some 
+Original Article
+Effect of educational interventions addressing blood groups
+and donation aspects on the knowledge and attitude
+of allied health sciences students 
+Nazish Saqlain1, Hafsa Habib2, Shazia Riaz3, Sidra Hareem4
+ABSTRACT
+Objective: To determine the effect of educational interventions on knowledge and approach of Allied Health Sciences 
+Students regarding blood groups and blood donation. 
+Methods: It was a cross-sectional study conducted at the department of Hematology and Transfusion Medicine, 
+University of Child Health Sciences, The Children’s Hospital, Lahore from October 2022-January 2023. A self-designed 
+questionnaire was used to assess the baseline knowledge of students followed by educational interventions in the 
+form of small group discussions, video lectures and practical demonstrations. Post-interventions assessment was done 
+using the same questionnaire 30 days later. Data obtained was analyzed using SPSS-23 software. A p-Value <0.05 was 
+considered significant. The reliability of the questionnaire was checked after the pilot study by using the SPSS-23 
+software and calculated Cronbach’s Alpha was 0.82.
+Results: Of the 99 participants, there were 13 males and 86 females with mean age of 21.41±1.478 years. Pre-interventions, 
+majority participants had moderate knowledge (81.8%). Medical Lab technologists showed better baseline knowledge 
+than the rest. Post-interventions, the level of knowledge among students increased to 94.9%. Pre-interventions, 
+knowledge about blood groups and donation ranged from 14.1-79% and 25.5-77.8% correct responses respectively while 
+post-interventions it went up to 92-100% for both aspects. The willingness to donate blood in future raised from 46.4% 
+to 92.9%.
+Conclusions: Educational interventions were effective in improving the knowledge of Allied Health Sciences students 
+about blood groups and blood donation. The enlightenment strategies positively influenced students towards the 
+active participation in blood donation campaigns.
+KEYWORDS: Educational interventions, Blood groups, Blood donation, Students, Questionnaire.
+doi: https://doi.org/10.12669/pjms.40.10.8803
+How to cite this: Saqlain N, Habib H, Riaz S, Hareem S. Effect of educational interventions addressing blood groups and donation aspects on the 
+knowledge and attitude of allied health sciences students . Pak J Med Sci. 2024;40(10):2261-2266.   doi: https://doi.org/10.12669/pjms.40.10.8803
+This is an Open Access article distributed under the terms of the Creative Commons Attribution License (http://creativecommons.org/licenses/by/3.0), which permits unrestricted 
+use, distribution, and reproduction in any medium, provided the original work is properly cited.
+
+Nazish Saqlain et al.
+Pak J Med Sci     November  2024    Vol. 40   No. 10      www.pjms.org.pk     2262
+of the challenges faced by transfusion services in our 
+country.3,4 Hemovigilance ensures donor as well as 
+recipient’s safety. The first step in achieving this goal 
+is the recruitment and retention of healthy voluntary 
+blood donors.5,6 Students particularly of medical 
+and paramedical specialties can become enthusiastic 
+voluntary blood donors and can act as best advocates 
+to encourage and raise awareness in the society 
+about blood donation. Educational interventions 
+are of paramount importance in equipping students 
+with knowledge and skills related to transfusion and 
+donation aspects.7 
+	 The University of Child Health Sciences, Lahore, 
+currently educates and provide training to Allied health 
+sciences students, including medical laboratory (MLT), 
+Dental (DT) and Operation theater technologists (OTT) 
+and Doctors of Physical Therapy (DPT) who become 
+directly involved in patient care and transfusion-
+related procedures. It is vital for these students to 
+have a comprehensive understanding of blood groups 
+and donation aspects to ensure patient safety. The 
+study was focused to find the baseline knowledge of 
+the students, let them participate in the educational 
+activity and then determine its impact. The objective 
+of the study was to determine the effect of educational 
+interventions on the knowledge of Allied Health 
+Sciences Students regarding blood groups and blood 
+donation and to find their approach towards voluntary 
+blood donation.
+METHODS
+	
+It was a cross-sectional study, conducted at the 
+department of Hematology and Transfusion Medicine, 
+University of Child Health Sciences, Lahore from 
+October 2022-January 2023.
+Ethical Approval: The study was approved by 
+the Institutional Review Board (1209/SAHS dated 
+11/08/2022).
+	 In this study, 99 students from four disciplines, that 
+is MLT, DT, OTT and DPT studying during research 
+period from 2nd to 4th year classes were included 
+through consecutive sampling. Informed consent was 
+taken from all the participants and the confidentiality 
+was maintained at each level of the response in the 
+study. The students who did not give consent or those 
+who could not attend all educational sessions or had 
+incomplete post-intervention proforma were excluded.
+	 Data was collected on a self-designed questionnaire, 
+the reliability of which was checked after the pilot 
+study and calculated Cronbach’s Alpha was 0.82. 
+The questionnaire (Appendix) consisted of four 
+sections. Section A, comprised of sociodemographic 
+details, section B consisted of 14 questions (Q1-
+14) that assessed participants’ knowledge of blood 
+groups, section C consisted of 15 questions (Q15-29) 
+that assessed knowledge about blood donation and 
+section D comprised of two questions (Q30-31) to 
+see the approach of students towards future blood 
+donation. The questionnaires were filled by students 
+who gave written informed consent to participate 
+in the study. This was followed by education in the 
+form of a small group discussions, video lectures, and 
+practical, hands-on session. The interventions applied 
+were same for all the students. One month after the 
+educational interventions, the same questionnaire was 
+administered to the same groups of students in order 
+to assess their effect.
+	 For the scoring of variables, a score of one was 
+awarded for correct answers and zero for wrong or 
+unanswered question, giving a range of 0-31. Scores 
+were converted to percentages and getting all the 
+correct answers score of 100% was given while getting 
+none of the questions correctly were scored as 0%. 
+The scores were graded as poor knowledge (scores 
+0%-49.9%), fair knowledge (scores between 50% and 
+79.9%), and good knowledge (scores 80%-100%). 
+Data analysis: Data was analyzed by SPSS version 
+23.0. Continuous variable such as age is expressed in 
+the form of Mean± SD, whereas categorical variables 
+are in the form of frequencies and percentages. Bar 
+chart was used to display the frequencies. A chi square 
+test was used to compare the results of pre- and post- 
+interventions with p-Value ≤0.05 was considered 
+significant.
+Table-I: Sociodemographic 
+Characteristics of Participants.
+Characteristics
+Frequency (%)
+Gender
+Males
+13(13.1)
+Females
+86(86.9)
+Age (years)
+18-20
+27(27.2)
+20-22
+48(48.4)
+22-24
+25(25.2)
+MeanSD
+21.411.478
+Educational Disciplines
+MLT
+60(60.6)
+DPT
+16(16.2)
+DT
+15(15.2)
+OTT
+8(8.1)
+Previous Experience of Blood donation
+Yes
+10(10.1)
+No
+89(89.9)
+Total
+99(100)
+
+Pak J Med Sci     November  2024    Vol. 40   No. 10      www.pjms.org.pk     2263
+RESULTS
+	
+Among 99 students, 60(60.6%) were from MLT, 16 
+(16.2) were from DPT, 15 (15.2) from DT and 8 (8.1) from 
+OTT disciplines. They comprised of 13 male and 86 
+female students with a ratio of 1:6.6. The mean age was 
+21.41±1.478 years. Only 10.1% participants had previous 
+experience of blood donation, (Table-I).
+	 Grades of knowledge before and after educational 
+interventions among different disciplines are shown 
+in Table-II,. Medical lab technologists showed better 
+baseline knowledge about blood groups and donation. 
+Post-interventions, >80% score rate achieved among 75-
+100% students of different disciplines. 
+	 The knowledge about blood groups before educational 
+interventions showed < 50% correct responses to Q8, Q9, 
+Q10 and Q13 were obtained. The questions addressed 
+different blood group systems apart from ABO, 
+nature of anti-A and anti-B antibodies, forward and 
+reverse blood grouping technique and Weak D antigen 
+detection respectively. Post- educational interventions, 
+the frequency of correct responses ranged from 92-
+100%. Educational interventions showed positive 
+significance in terms of improving knowledge for 13 out 
+of 14 questions, Table-III.
+	 Pre-educational interventions, the responses to 
+questions regarding annual blood donation frequency, 
+suitable age for blood donor, time required per 
+donation, blood donation during fasting and storage 
+conditions for blood components were less than 50%. 
+Post- educational interventions, the frequency of correct 
+responses for different questions ranged from 91-100%. 
+Significant impact of these interventions was found in 
+getting correct answers to 11/15 questions, Table-IV.
+	 After the educational interventions, the willingness to 
+donate blood in future on voluntary basis raised from 
+46.4% to 92.9% among the participants. While 96.9% 
+said that they would encourage their friends, family 
+and colleagues to participate actively in blood donation 
+campaigns after educational sessions, Fig.1.
+DISCUSSION
+	
+The rapidly evolving healthcare technologies have so 
+far failed to provide an alternative non-human method 
+for supplying blood and blood products. In a developing 
+country like ours, lack of knowledge, blood donor 
+recruitment and retention plan and various myths have 
+resulted in limited number of voluntary donations.4,8 
+This challenge can be tackled by adopting such strategies 
+that can overcome the misconceptions and also motivate 
+the public to donate at an early age so that they become 
+lifelong voluntary donors. Medical and Paramedical 
+students can play a pivotal role in this regard. Our study 
+focused on such educational interventions involving the 
+Allied Health Sciences Students.
+Nazish Saqlain et al.
+Fig.1: Pre- and Post- educational interventions positive 
+responses about voluntary blood donation.
+Table-II: Pre- and Post-Intervention Blood Groups and Blood Donation 
+Knowledge grading among different Allied Health Sciences disciplines.
+Disciplines
+Educational
+Interventions
+Knowledge level
+Poor knowledge (50% score)
+Fair Knowledge  (50-80%)
+Good knowledge  (80%)
+MLT
+Pre
+0(0)
+52(86.6)
+4(6.7)
+Post
+0(0)
+0(0)
+60(100)
+DPT
+Pre
+2(13)
+13(81)
+1(6.2)
+post
+0(0)
+0(0)
+16(100)
+DT
+Pre
+5(33.3)
+10(66.6)
+0(0)
+Post
+0(0)
+3(20)
+12(80)
+OTT
+Pre
+2(25)
+6(75)
+0(0)
+Post
+0(0)
+2(25)
+6(75)
+
+Pak J Med Sci     November  2024    Vol. 40   No. 10      www.pjms.org.pk     2264
+	 The study revealed that the most of the participants 
+were 20-22 years old. Majority of the students had no 
+previous blood donation experience showing non-
+participation in blood donation drives at community level. 
+Infrequent history of donation among medical students 
+have also been reported by Aslami et al (10%), Devi et al 
+(14%) and Nwogoh et al (22%).9-11 Samira AW et al found 
+that majority of medical students had not donated blood 
+despite good knowledge of blood donation.12 We found 
+that educational interventions significantly improved 
+students’ knowledge about blood donation and blood 
+groups. At baseline, 81.8% of the participants had fair 
+knowledge while post intervention, 94.9% were in the 
+good knowledge category. The findings are similar to the 
+previous studies.13,14
+	 Before educational interventions, correct responses for 
+questions related to blood group systems ranged from 
+14-79%. The items with poor response were about minor 
+blood group systems, Weak D and forward and reverse 
+blood grouping technique. Students’ acquaintance of 
+blood groups improved after educational interventions. 
+The findings are concordant with previous studies in 
+terms of few questions.9,13 Most of the studies have only 
+focused on common blood group systems or students’ 
+own ABO and Rh blood group.13,15,16 Regarding baseline 
+knowledge about blood donation, correct responses to 
+five out of fifteen questions were particularly low (<50%). 
+	 After the educational interventions, correct response 
+rate increased significantly for majority of the items. 
+Ugwu NI et al had shown similar effect of educational 
+Nazish Saqlain et al.
+Table-III: Pre- and Post- Educational Interventions Correct and Incorrect Responses about Blood Groups.
+Questions
+Pre-Interventions  N (%)
+Post-Interventions  N (%)
+(X2)P-value
+Responses
+Correct
+Incorrect
+Correct
+Incorrect
+Q1
+Which blood group is the Universal 
+Recipient for RBCs conc. transfusion?
+61(61.6)
+38(38.3)
+97(98)
+2(2.0)
+0.001
+Q2
+Which blood type is considered as a 
+universal whole blood donor?
+57(57.6)
+42(42.4)
+94(95)
+5(5.0)
+(46.06) 
+0.001
+Q3
+What antigens are present on RBCs in O 
+blood group individuals?
+64(64.6)
+35(35.3)
+97(98)
+2(2.0)
+0.001
+Q4
+What antibodies are present in serum of 
+O blood group individuals?
+59(59.5)
+40(40.4)
+98(99)
+1(1.0)
+0.001
+Q5
+Which blood group is the first choice in 
+terms of emergency plasma transfusion?
+57(57.7)
+42(42.4)
+94(95)
+5(5.0)
+0.001
+Q6
+What are methods of blood group deter-
+mination?
+52(52.5)
+47(47.4)
+99(100)
+0(0)
+0.001
+Q7
+What is the interpretation of blood 
+groups for given results?
+79(79.7)
+20(20.2)
+99(100)
+0(0)
+(8.756)    
+0.045
+Q8
+What are different Blood group systems 
+other than ABO?
+33(33.3)
+66(66.7)
+99(100)
+0(0)
+0.001
+Q9
+What is the nature of anti-A and anti-B 
+antibodies?
+14(14.1)
+85(85.9)
+91(92)
+8(8.0)
+0.001
+Q10
+Can you interpret results of Forward 
+and reverse blood grouping?
+30(30.3)
+69(69.6)
+93(94)
+6(6.0)
+0.001
+Q11
+What are Rh antibodies in nature?
+46(46.4)
+53(53.5)
+95(96)
+4(4.0)
+0.001
+Q12
+Which clinical conditions are associated 
+with Rh antibodies?
+63(63.6)
+36(36.3)
+99(100)
+0(0)
+0.001
+Q13
+Do you know about Weak D antigen?
+29(29.2)
+70(70.7)
+95(96)
+4(4.0)
+0.001
+Q14
+Do you know the blood group associat-
+ed with resistance to P. vivax malaria?
+45(45.5)
+54(54.5)
+99(100)
+0(0)
+0.001
+
+Pak J Med Sci     November  2024    Vol. 40   No. 10      www.pjms.org.pk     2265
+Table-IV: Pre- and Post- Educational Interventions Correct and Incorrect Responses about Blood Donation.
+Pre-Interventions N (%)
+Post-Interventions N (%)
+(X2) P-value
+Questions
+Responses
+Correct
+Incorrect
+Correct
+Incorrect
+Q15
+What is the volume of donated blood?
+57(57.6)
+42(42.4)
+96(97)
+3(3.0)
+0.007
+Q16
+How many times a donor can donate blood 
+annually?
+39(39.4)
+60(60.6)
+94(95)
+5(5.0)
+0.002
+Q17
+What is the suitable age of a blood donor?
+25(25.2)
+74(74.7)
+90(91)
+9(9.0)
+0.034
+Q18
+What is the minimum weight of a donor?
+57(57.6)
+42(42.4)
+99(100)
+0(0)
+0.001
+Q19
+Which Transfusion transmissible infections 
+(TTI) are mandatory to be screened in allo-
+genic blood units in Pakistan?
+71(71.7)
+28(28.2)
+98(99)
+1(1.0)
+(13.08)     
+0.002
+Q20
+What is the duration of blood donation 
+process?
+26(26.2)
+73(73.7)
+95(96)
+4(4.0)
+0.001
+Q21
+Can one donate blood while fasting?
+35(35.4)
+64(64.6)
+98(99)
+1(1.0)
+0.001
+Q22
+Can a person develop anemia after blood 
+donation?
+56(56.6)
+43(43.4)
+99(100)
+0(0)
+0.001
+Q23
+Can blood be separated into components?
+77(77.8)
+22(22.2)
+99(100)
+0(0)
+(13.27)  
+0.001
+Q24
+Can you tell names of different blood prod-
+ucts?
+77(77.8)
+22(22.2)
+99(100)
+0(0)
+(13.27) 
+0.001
+Q25
+Do you know that one unit of donated 
+blood can be used for more than one pa-
+tient?
+66(66.7)
+33(33.3)
+99(100)
+0(0)
+0.001
+Q26
+Do you think you can do your routine job 
+next day after donation?
+77(77.8)
+22(22.2)
+99(100)
+0(0)
+(13.27)  
+0.001
+Q27
+Do you know about directed, replacement 
+and voluntary blood donors?
+83(83.8)
+16(16.2)
+99(100)
+0(0)
+Q28
+Can you donate after
+COVID vaccination/resolved infection?
+59(59.6)
+40(40.4)
+98(99)
+1(1.0)
+Q29
+Do you know that blood components can be 
+stored?
+47(47.5)
+52(52.5)
+92(93)
+7(7.0)
+0.001
+strategies in increasing knowledge of students regarding 
+blood donation.13 Gupta et al. studied 135 paramedical 
+students and revealed the knowledge gap about blood 
+donation. It was also pointed out that students who 
+had donated blood previously had better knowledge 
+of the process.17 Sabu KM have reported good level 
+of knowledge among allied health sciences students 
+(53.1%).18 Similar findings are revealed by other studies 
+including medical students.19 
+	 However, a previous study showed poor knowledge 
+of blood donation among medical students which could 
+have been contributed to the selection of undergraduate 
+students in the early years of medical education.9 Before 
+educational interventions, about half of the students 
+were willing to donate voluntarily and want themselves 
+to be registered as a voluntary blood donor. Similar 
+number showed commitment to encourage their family 
+and friends to participate in blood donation camps. 
+Martínez-Santos AE and colleagues have revealed low 
+knowledge scores among medical students and have 
+stressed on developing specific strategies in curriculum 
+to encourage students to become regular blood donors.20 
+We found a significant change in the approach of 
+students towards voluntary blood donation after 
+educational sessions. Similar findings are reported by 
+previous studies.13,19,21
+
+Pak J Med Sci     November  2024    Vol. 40   No. 10      www.pjms.org.pk     2266
+Nazish Saqlain et al.
+	 The basic goal of blood donor education is to promote 
+knowledge, attitudinal change, and to educate the 
+donors about self-selection and self-exclusion. This study 
+has revealed the knowledge gap among paramedical 
+students. However, at the same time, this study has 
+shown potential change in their knowledge and attitude 
+with the help of specific educational interventions. 
+Donor education relieves fears and strengthen public 
+confidence in safe blood supply.22 This can be facilitated 
+through simple but clear messages to the target audience, 
+particularly young potential donors, starting the efforts 
+with healthcare providers. 
+Limitations: The study has some limitations including 
+selection bias in terms of gender representation. 
+Implementation of change in students’ attitude 
+towards voluntary blood donation could not be seen 
+as the study was time bound. However, future studies 
+can focus on educational sessions and measurement of 
+their effects through candidates’ participation in blood 
+donation camps.
+CONCLUSION
+	
+Educational interventions are effective in improving 
+the knowledge of Allied Health Sciences students 
+about blood groups and blood donation. The attitude 
+toward voluntary blood donation can be improved with 
+educational interventions. Therefore, there is a need for 
+frequent educational sessions among potential blood 
+donors to ensure a sustained pool of voluntary blood 
+donors particularly in our part of the world.
+Grant Support & Financial Disclosures: None.
+REFERENCES
+1.	
+Delaney M. Blood donation for all: Inclusivity is impor-
+tant to the blood supply. Blood Transfus. 2021;19(1):1-2. doi: 
+10.2450/2020.0303-20
+2.	
+Blood safety and availability. World Health organization. 2023. 
+Available 
+at: 
+https://www.who.int/news-room/fact-sheets/
+detail/blood-safety-and-availability (Accessed: July 16, 2024). 
+3.	
+Zaheer HA, Waheed U. Blood safety system reforms in Pakistan. 
+Blood Transfus. 2014;12(4):452-457. doi: 10.2450/2014.0253-13
+4.	
+Ehsan H, Wahab A, Shafqat MA, Sana MK, Khalid F, Abdullah 
+SM, et al. A Systematic Review of Transfusion-Transmissible 
+Infections Among Blood Donors and Associated Safety Challenges 
+in Pakistan. J Blood Med. 2020 Nov 2;11:405-420. doi: 10.2147/
+JBM.S277541.
+5.	
+Baig M, Habib H, Haji AH, Alsharief FT, Noor AM, Makki RG, et 
+al. Knowledge, misconceptions and motivations towards blood 
+donation among university students in Saudi Arabia. Pak J Med Sci 
+2013;29(6):1295-1299. doi: 10.12669/pjms.296.4137
+6.	
+Saqlain N. Hemovigilence - Application in Tertiary Care Hospitals. 
+Natl J Health Sci. 2019;4:49-51. doi: 10.21089/njhs.42.0049
+7.	
+Zekioğlu A, Semerci R. The effectiveness of training activities on 
+knowledge and attitudes with regard to blood donation among 
+health sciences students. J Public Health Berl. 2023;31:505-512. doi: 
+10.1007/s10389-021-01574-2
+8.	
+Mumtaz Z, Bowen S, Mumtaz R. Meanings of blood, bleeding and 
+blood donations in Pakistan: implications for national vs global 
+safe blood supply policies. Health Policy Plan. 2012;27(2):147-155. 
+doi: 10.1093/heapol/czr016
+9.	
+Aslami NA, Jobby A, Simon S, Nazarudeen N, Raj P, Ramees M, et 
+al. Assessment of Knowledge, Attitude and Practice (KAP) of blood 
+donation among MBBS students of a Medical College in Kollam, 
+Kerala. J Evol Med Dent Sci. 2015;4(35):6086-6095. doi: 10.14260/
+JEMDS/2015/887
+10.	 Devi HS, Laishram J, Shantibala, Elangbam V. Knowledge, attitude 
+and practice (KAP) of blood safety and donation. Indian Med 
+Gazette. 2012:1-5.
+11.	 Nwogoh B, Aigberadion U, Nwannadi AI. Knowledge, Attitude, and 
+Practice of Voluntary Blood Donation among Healthcare Workers 
+at the University of Benin Teaching Hospital, Benin City, Nigeria. J 
+Blood Transfus. 2013;2013:797830. doi: 10.1155/2013/797830
+12.	 Samira AW, Ahmed S, Poirier J, Okeke D, Chima J, Bamisaye V, et 
+al. Voluntary Blood Donation - Knowledge, Attitude and Practice 
+amongst Students of Medical Schools Located in the Caribbean. 
+Am J Microbiol Res. 2018;6(2):42-46. doi: 10.12691/ajmr-6-2-2
+13.	 Ugwu NI, Uneke CJ, Ugwu CN, Oti WJO, Agbo UN, Akamike 
+IC, et al. Effect of Blood Donor Educational intervention on the 
+knowledge and Attitude towards Voluntary Blood Donation 
+among Medical Students at a Nigerian University. Niger Med J. 
+2020;61(3):163-168. doi: 10.4103/nmj.NMJ_177_19
+14.	 Zucoloto ML, Bueno-Silva CC, Ribeiro-Pizzo LB, Martinez EZ. 
+Knowledge, attitude and practice of blood donation and the 
+role of religious beliefs among health sciences undergraduate 
+students. Transfus Apher Sci. 2020;59(5):102822. doi: 10.1016/j.
+transci.2020.102822
+15.	 Alsalmi MA, Almalki HM, Alghamdi AA, Aljasir BA. Knowledge, 
+attitude and practice of blood donation among health professions 
+students in Saudi Arabia; A cross-sectional study. J Family Med 
+Prim Care. 2019;8(7):2322-2327. doi: 10.4103/jfmpc.jfmpc_415_19
+16.	 Prabu IJ, Anbumani J. A study to assess the effectiveness of video 
+assisted teaching programme on the level of knowledge regarding 
+blood donation among GNM 1st year students of AMT School, 
+Jammu. Int J Nurs Stud Adv. 2020;8:127-132. doi: 10.5958/ 2454-
+2652.2020.00030.X
+17.	 Gupta S, Gupta So, Gupta PK, Kumar N. A Study of Assessment 
+of Knowledge, Attitude and Practice of Blood Donation among 
+Paramedical Students. Int J Health Clin Res. 2021;4(22):219-222. 
+18.	 Sabu KM, Remya A, Binu VS, Vivek R. Knowledge, attitude and 
+practice on blood donation among health science students in a 
+university campus, South India. J Health Allied Sci. 2011;10:6-7. 
+http://www.ojhas.org/issue38/2011-2-6.htm 
+19.	 Ahmed Z, Zafar M, Khan AA, Anjum MU, Siddique MA. 
+Knowledge, Attitude and Practices about Blood Donation among 
+Undergraduate Medical Students in Karachi. J Infect Dis Ther 
+2014;2:134. doi: 10.4172/2332-0877.1000134 
+20.	 Martínez-Santos AE, Fernández-De-La-Iglesia JD, Casal-Otero L, 
+Pazos-Couselo M, Rodríguez-González R. Blood donation attitudes 
+and knowledge in Spanish undergraduates with roles in health-
+education. Transfus Apher Sci. 2022;61(4):103416. doi: 10.1016/j.
+transci.2022.103416
+21.	 Majdabadi H A, Kahouei M, Taslimi S, Langari M. Awareness 
+of and attitude towards blood donation in students at the 
+Semnan University of Medical Sciences. Electron Physician. 
+2018;10(5):6821-6828. doi: 10.19082/6821
+22.	 Fernández de la Iglesia J. del C, Martínez-Santos A.-E, Rodríguez-
+González R, Cebreiro B, Fernández-Morante C, Casal-Otero, L. 
+Service-learning to improve attitudes towards blood donation 
+among university students. Health Educ J. 2020;79(7):812-825. 
+doi: 10.1177/0017896920926627
+Authors’ Contribution:
+NS: Designed the research, contributed in manuscript 
+writing and gave final approval of the version to be 
+published.
+HH: Designed Questionnaire and conducted survey, 
+Collected & Interpreted data, drafted and compiled the 
+initial version of manuscript.
+SR: Collected data, drafted manuscript, critically 
+reviewed the final version.
+SH: Conducted survey, collected and analyzed data, 
+wrote and revised manuscript.
+All authors are equally responsible and accountable for 
+ensuring the accuracy and integrity of any part of this 
+work.

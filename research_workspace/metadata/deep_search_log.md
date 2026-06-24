@@ -1,0 +1,48 @@
+# Deep Literature Search Log
+
+Cutoff date: 2022-06-24
+
+- OpenAlex `"blood donation" "medical students" Pakistan`: 50 found, 25 relevant recent candidates
+- SemanticScholar `"blood donation" "medical students" Pakistan`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22blood+donation%22+%22medical+students%22+Pakistan&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"blood donation" "medical students" Pakistan`: 50 found, 31 relevant recent candidates
+- EuropePMC `"blood donation" "medical students" Pakistan`: 26 found, 6 relevant recent candidates
+- OpenAlex `"blood donation" "MBBS" Pakistan`: 34 found, 9 relevant recent candidates
+- SemanticScholar `"blood donation" "MBBS" Pakistan`: 50 found, 10 relevant recent candidates
+- Crossref `"blood donation" "MBBS" Pakistan`: 50 found, 6 relevant recent candidates
+- EuropePMC `"blood donation" "MBBS" Pakistan`: 13 found, 0 relevant recent candidates
+- OpenAlex `"voluntary blood donation" Pakistan students`: 50 found, 19 relevant recent candidates
+- SemanticScholar `"voluntary blood donation" Pakistan students`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22voluntary+blood+donation%22+Pakistan+students&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"voluntary blood donation" Pakistan students`: 50 found, 24 relevant recent candidates
+- EuropePMC `"voluntary blood donation" Pakistan students`: 21 found, 9 relevant recent candidates
+- OpenAlex `"blood donation" Lahore students Pakistan`: 50 found, 12 relevant recent candidates
+- SemanticScholar `"blood donation" Lahore students Pakistan`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22blood+donation%22+Lahore+students+Pakistan&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"blood donation" Lahore students Pakistan`: 50 found, 3 relevant recent candidates
+- EuropePMC `"blood donation" Lahore students Pakistan`: 7 found, 2 relevant recent candidates
+- OpenAlex `"knowledge attitude practice" "blood donation" Pakistan students`: 28 found, 8 relevant recent candidates
+- SemanticScholar `"knowledge attitude practice" "blood donation" Pakistan students`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22knowledge+attitude+practice%22+%22blood+donation%22+Pakistan+students&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"knowledge attitude practice" "blood donation" Pakistan students`: 50 found, 32 relevant recent candidates
+- EuropePMC `"knowledge attitude practice" "blood donation" Pakistan students`: 5 found, 2 relevant recent candidates
+- OpenAlex `"blood donation" "future healthcare workers" Pakistan`: 1 found, 0 relevant recent candidates
+- SemanticScholar `"blood donation" "future healthcare workers" Pakistan`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22blood+donation%22+%22future+healthcare+workers%22+Pakistan&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"blood donation" "future healthcare workers" Pakistan`: 50 found, 4 relevant recent candidates
+- EuropePMC `"blood donation" "future healthcare workers" Pakistan`: 1 found, 0 relevant recent candidates
+- OpenAlex `"blood donation" "allied health sciences" Lahore`: 3 found, 2 relevant recent candidates
+- SemanticScholar `"blood donation" "allied health sciences" Lahore`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22blood+donation%22+%22allied+health+sciences%22+Lahore&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"blood donation" "allied health sciences" Lahore`: 50 found, 6 relevant recent candidates
+- EuropePMC `"blood donation" "allied health sciences" Lahore`: 4 found, 2 relevant recent candidates
+- OpenAlex `"blood donation" "Wah Medical College"`: 1 found, 1 relevant recent candidates
+- SemanticScholar `"blood donation" "Wah Medical College"`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22blood+donation%22+%22Wah+Medical+College%22&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"blood donation" "Wah Medical College"`: 50 found, 16 relevant recent candidates
+- EuropePMC `"blood donation" "Wah Medical College"`: 0 found, 0 relevant recent candidates
+- OpenAlex `"blood donation" "private medical college" Lahore`: 5 found, 4 relevant recent candidates
+- SemanticScholar `"blood donation" "private medical college" Lahore`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22blood+donation%22+%22private+medical+college%22+Lahore&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"blood donation" "private medical college" Lahore`: 50 found, 4 relevant recent candidates
+- EuropePMC `"blood donation" "private medical college" Lahore`: 0 found, 0 relevant recent candidates
+- OpenAlex `"blood donation" "medical students" India Pakistan`: 50 found, 19 relevant recent candidates
+- SemanticScholar `"blood donation" "medical students" India Pakistan`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22blood+donation%22+%22medical+students%22+India+Pakistan&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"blood donation" "medical students" India Pakistan`: 50 found, 27 relevant recent candidates
+- EuropePMC `"blood donation" "medical students" India Pakistan`: ERROR 504 Server Error: Gateway Time-out for url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22blood+donation%22+%22medical+students%22+India+Pakistan%29+AND+FIRST_PDATE%3A%5B2022-06-24+TO+2026-12-31%5D&format=json&pageSize=50&resultType=core
+- OpenAlex `"voluntary blood donation" "medical students" South Asia`: 50 found, 17 relevant recent candidates
+- SemanticScholar `"voluntary blood donation" "medical students" South Asia`: ERROR 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22voluntary+blood+donation%22+%22medical+students%22+South+Asia&limit=50&fields=title%2Cabstract%2Cyear%2Cauthors%2Cvenue%2Curl%2CexternalIds%2CopenAccessPdf%2CcitationCount%2CpublicationDate
+- Crossref `"voluntary blood donation" "medical students" South Asia`: 45 found, 23 relevant recent candidates
+- EuropePMC `"voluntary blood donation" "medical students" South Asia`: ERROR 502 Server Error: Bad Gateway for url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22voluntary+blood+donation%22+%22medical+students%22+South+Asia%29+AND+FIRST_PDATE%3A%5B2022-06-24+TO+2026-12-31%5D&format=json&pageSize=50&resultType=core

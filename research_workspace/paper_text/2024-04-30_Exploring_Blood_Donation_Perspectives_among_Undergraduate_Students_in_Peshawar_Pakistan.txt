@@ -1,0 +1,980 @@
+Original Article
+Exploring Blood Donation: Perspectives among Undergraduate Students in 
+Peshawar, Pakistan
+1
+2*
+2
+2
+2
+2
+3
+Salman Zahir , Khansa Khan , Muhammad Atif , Wisal Khan , Haseeb Khan , Imad Khan , Somia Mazhar  and Jamal 
+1
+Shah
+¹Department of Medicine and Surgery, Northwest General Hospital and Research Center, Peshawar, Pakistan
+²Department of Medicine and Surgery, Northwest School of Medicine, Peshawar, Pakistan
+³Department of Biomedical Sciences, National University of Sciences and Technology (NUST), Islamabad, Pakistan
+donors. Women, nearly half the population, are notably 
+underrepresented in blood donation statistics [1, 4, 5]. 
+Studies show widespread misconceptions and varying 
+attitudes towards blood donation, alongside reasons for 
+not donating such as lack of awareness, family disapproval, 
+and fear of pain or side effects [6-8]. Contrarily, incentives 
+like free health checks or gifts can encourage voluntary 
+donations [9]. Despite limited research, physically ït 
+university students could be key potential donors [10]. The 
+rationale for this study underscores the urgent necessity to 
+comprehend the knowledge, attitudes, barriers, and 
+motivational factors inðuencing voluntary blood donation 
+among undergraduate students in Peshawar, Pakistan.
+Blood donation and transfusion practices in Pakistan are 
+less developed compared to global standards, with around 
+170 public and 450 private, mostly hospital-based, blood 
+banks [1]. The country's low human development index 
+reðects a lack of a reliable blood service system, similar to 
+other underdeveloped regions [2, 3]. There is a signiïcant 
+gap between the demand for and availability of blood due to 
+a shortage of regular donors [3]. Safety concerns, 
+particularly regarding transfusion transmissible diseases, 
+are also critical in underdeveloped nations like Pakistan 
+[4]. Voluntary donors, who represent only 10% of donors in 
+Pakistan, are crucial for supplying safe, high-quality blood, 
+whereas 90% of donations come from replacement or paid 
+I N T R O D U C T I O N
+To improve voluntary donation and public health in the face of Pakistan's shifting regulations and 
+challenges, it is crucial to comprehend the blood donation patterns of undergraduate students 
+in Peshawar. Objective: To compare and assess undergraduate students in medical, allied 
+health sciences, and non-medical ïelds in Peshawar, Pakistan, on their knowledge, attitudes, 
+barriers to, and motivations for, blood donation. Methods: An eight-month observational cross-
+sectional study with 1232 undergraduate students from various academic ïelds was conducted. 
+Participants were assessed through a comprehensive questionnaire regarding blood donation. 
+Data were analyzed using SPSS version 27.0, employing descriptive statistics and the chi-
+square test. Results: The study enrolled 1232 undergraduate students, with 65.2% male and 
+34.6% female participants. Among them, 82.3% were aware of their blood group. While 24.74% 
+exhibited poor knowledge about blood donation, 62.98% demonstrated moderate knowledge, 
+and 12.29% had good knowledge. Additionally, 39.9% had never donated blood, but 83.9% 
+expressed willingness to donate in the future. Fear of needles (13.90%), fear of infection 
+(13.20%), and medical unïtness (13.10%) were signiïcant barriers, while motivations included 
+saving lives (22.20%), helping friends and family (19.40%), and moral obligation (14.80%). 
+Conclusions: The study concluded that undergraduate students in Peshawar possess a 
+moderate level of understanding regarding blood donation, with medical students showing 
+higher knowledge levels. Despite variations across disciplines, positive attitudes towards 
+donation were common, indicating potential for increased voluntary donation. 
+VOL. 05, ISSUE. 06 
+JUNE 2022
+Keywords: 
+Blood Donation, Public Health, Blood Groups
+*Corresponding Author: 
+Khansa Khan
+Department of Medicine and Surgery, Northwest 
+School of Medicine, Peshawar, Pakistan
+khansakhan515@yahoo.com
+th
+Received Date: 24  March, 2024
+th
+Acceptance Date: 27  April, 2024
+th
+Published Date: 30  April, 2024
+A R T I C L E I N F O
+A B S T R A C T
+Zahir S et al.,
+ DOI: https://doi.org/10.54393/pbmj.v7i04.1068
+Blood Donation Perceptions in Peshawar Undergraduates
+How to Cite: 
+Zahir, S., Khan, K., Atif, M., Khan, W., Khan, H., Khan, I., 
+Mazhar, S., & Shah, J. (2024). Exploring Blood 
+Donation: Perspectives among Undergraduate 
+Students in Peshawar, Pakistan: Blood Donation 
+Perceptions in Peshawar Undergraduates. Pakistan 
+BioMedical Journal, 7(04). https://doi.org/10.54393/ 
+pbmj.v7i04.1068
+PAKISTAN BIOMEDICAL JOURNAL 
+https://www.pakistanbmj.com/journal/index.php/pbmj/index
+ISSN (P): 2709-2798, (E): 2709-278X
+Volume 7, Issue 4  (April 2024)
+18
+Copyright © 2024. PBMJ, Published by Crosslinks International Publishers
+PBMJ VOL. 7 Issue. 4 April 2024
+
+This study aimed to inform evidence-based strategies that 
+promote altruism and improve public health outcomes in 
+the community.
+M E T H O D S
+The study utilized a comparative observational cross-
+sectional method in Peshawar, Khyber Pakhtunkhwa, 
+Pakistan from May to December 2023. A total of 1250 
+questionnaires were distributed to achieve a target sample 
+of 1082 participants, calculated using the Open Epi Sample 
+Size Calculator with a 99.9% conïdence level and a 5% 
+conïdence limit. Out of these, 1232 were returned 
+completed. Participants included 496 medical, 385 non-
+medical, and 351 allied health sciences students, selected 
+via a convenient non-random method. Inclusion criteria 
+were students enrolled in relevant undergraduate 
+programs, excluding non-enrolled, non-consenting, or 
+those submitting incomplete questionnaires. 
+Conïdentiality and verbal consent were ensured, with 
+ethics approval from the Northwest School of Medicine's 
+Institutional Review Board (IRB) (Reference No: EC/2023-
+SM/064, dated: 20th March, 2023). Data were gathered 
+using a standardized questionnaire covering 
+demographics, knowledge, attitudes, barriers, and 
+motivations related to blood donation and analyzed using 
+SPSS version 27.0, employing descriptive statistics and the 
+chi-square test to assess relationships across disciplines, 
+with a signiïcance level of 0.05. Knowledge scores ranged 
+from (0-12), categorized into poor (0-4), moderate (5-8), and 
+good (9-12).
+1232 people from 385 non-medical, 496 medical, and 351 
+allied health science ïelds were polled for the study. The 
+participants were aged 18 to 30 (average age 21.39 ± 2.098), 
+with 34.6% being female and 65.2% being male. 45.1% of 
+the institutional distribution was private and 54.7% was 
+public. Most students (70.2%) had junior status 
+academically, and 82.3% knew their blood type. Among 
+those who knew, the blood group breakdown was 
+comprised of 236 A+, 43 A-, 279 B+, 50 B-, 132 O+, 30 O-, 193 
+AB+, and 54 AB-(Table 1).
+R E S U L T S
+Table 1: Demographics of the Participants
+19
+Copyright © 2024. PBMJ, Published by Crosslinks International Publishers
+PBMJ VOL. 7 Issue. 4 April 2024
+Zahir S et al.,
+ DOI: https://doi.org/10.54393/pbmj.v7i04.1068
+Blood Donation Perceptions in Peshawar Undergraduates
+Variables
+Medical
+ (%)
+Non-Medical 
+(%)
+Total 
+(%)
+805 (100)
+427 (100)
+557 (100)
+675 (100)
+867 (100)
+365 (100)
+743 (100)
+Male
+295 (36.6)
+273 (33.9)
+112 (26.2)
+199 (35.7)
+186 (27.6)
+254 (29.3)
+131 (35.9)
+182 (24.5)
+201 (47.1)
+312 (56)
+184 (27.3)
+344 (39.7)
+152 (41.6)
+360 (48.5)
+Female
+Private
+Public
+Junior Year
+Senior Year
+Urban
+Allied Health 
+Sciences (%)
+237 (29.4)
+114 (26.7)
+46 (8.3)
+305 (45.2)
+269 (31)
+82 (22.5)
+201 (27.1)
+489 (100)
+203 (41.5)
+136 (27.8)
+Rural
+150 (30.7)
+Do you know your Blood Group?
+Yes
+455 (44.7)
+292 (28.7)
+270 (26.5)
+1017 (100)
+215 (100)
+1232 (100)
+81 (37.7)
+351 (28.5)
+93 (43.3)
+385 (31.3)
+41 (19.1)
+496 (40.3)
+No
+Total
+Table 2 demonstrates in detail the knowledge of the 
+participants regarding blood donation, along with the chi-
+square and p-values for each corresponding variable. 
+Table 2: Knowledge of the Participants Regarding Blood Donation
+Variables
+Medical
+ (%)
+2
+X -
+Value
+P-
+Value
+Yes
+No
+Don't Know
+426 (46.7)
+51 (19.9)
+19 (30.2)
+Non-
+Medical (%)
+295 (32.3)
+75 (29.3)
+15 (23.8)
+Can a person be infected by receiving Blood Donation?
+Allied Health 
+Sciences (%)
+192 (21)
+130 (50.8)
+29 (46)
+Total 
+(%)
+913 (100)
+256 (100)
+63 (100)
+0.000 108.233
+Yes
+No
+Don't Know
+69 (26.4)
+414 (47.1)
+13 (14.1)
+108 (41.4)
+84 (32.2)
+261 (100)
+879 (100)
+92 (100)
+217 (24.7)
+50 (54.3)
+248 (28.2)
+29 (31.5)
+Can Individuals with infectious diseases donate blood?
+0.000 76.669
+16 Years
+18 Years
+20 Years
+94 (27.6)
+336 (45.5)
+66 (42.9)
+119 (35)
+209 (28.3)
+57 (37)
+127 (37.4)
+193 (26.2)
+31 (20.1)
+340 (100)
+738 (100)
+154 (100)
+What do you think is the minimum age limit for blood donation?
+0.000 38.544
+16 (36.4)
+16 (21.1)
+101 (17.8)
+112 (35.3)
+35 (57.4)
+105 (63.6)
+7 (15.9)
+37 (48.7)
+284 (49.9)
+115 (36.3)
+17 (27.9)
+36 (21.8)
+Weekly
+Monthly
+3 Months
+6 Months
+Annually
+Don't Know
+21 (47.7)
+23 (30.3)
+184 (32.3)
+90 (28.4)
+9 (14.8)
+24 (1.5)
+44 (100)
+76 (100)
+569 (100)
+317 (100)
+61 (100)
+165 (100)
+How often can an individual donate blood?
+0.000 169.033
+55 Years
+65 Years
+75 Years
+347 (37.1)
+125 (51.7)
+23 (42.6)
+307 (32.8)
+64 (26.4)
+14 (25.9)
+281 (30.1)
+53 (21.9)
+17 (31.5)
+935 (100)
+242 (100)
+54 (100)
+What do you think is the maximum age limit for blood donation?
+0.001
+17.868
+500ml
+Upto 1000ml
+Don't Know
+292 (43.1)
+102 (34.5)
+102 (39.5)
+174 (25.7)
+88 (29.7)
+122 (47.3)
+211 (31.2)
+106 (35.8)
+34 (13.2)
+677 (100)
+296 (100)
+258 (100)
+What volume of blood is collected during each donation?
+0.001 60.539
+<20 min
+20-60 min
+Don't Know
+213 (37.3)
+173 (44.8)
+110 (40)
+185 (32.4)
+81 (21)
+119 (43.3)
+173 (30.3)
+132 (34.2)
+46 (16.7)
+571 (100)
+386 (100)
+275 (100)
+What is the duration of donation process?
+0.000 47.638
+50kg
+70kg
+100kg
+286 (43.7)
+185 (36.5)
+24 (34.8)
+151 (23.1)
+209 (41.2)
+25 (36.2)
+218 (33.3)
+113 (22.3)
+20 (29)
+655 (100)
+507 (100)
+69 (100)
+Minimum weight for blood donation?
+0.000 47.056
+11.5g/dl
+12.5g/dl
+13.5g/dl
+Don't Know
+45 (26.5)
+168 (35.1)
+247 (61.4)
+36 (19.9)
+36 (21.2)
+169 (35.3)
+48 (11.9)
+132 (72.9)
+89 (52.4)
+142 (29.6)
+107 (26.6)
+13 (7.2)
+170 (100)
+479 (100)
+402 (100)
+181 (100)
+Minimum Hemoglobin for male donor?
+0.000 294.820
+
+Figure 1 data showcases that among the participants, 
+24.74% exhibited a poor level of knowledge regarding blood 
+donation. 62.98%, demonstrated a moderate level of 
+knowledge on the subject. While a smaller yet notable 
+portion of the participants, amounting to 12.29%, showed a 
+good level of knowledge regarding blood donation.
+Table 3: Attitude of Participants towards Blood Donation
+The study identiïed barriers to blood donation, including 
+fear of needles (13.90%), fear of infection (13.20%), and 
+medical unïtness (13.10%). Parental restrictions affected 
+20
+Copyright © 2024. PBMJ, Published by Crosslinks International Publishers
+PBMJ VOL. 7 Issue. 4 April 2024
+Zahir S et al.,
+ DOI: https://doi.org/10.54393/pbmj.v7i04.1068
+Blood Donation Perceptions in Peshawar Undergraduates
+11.5g/dl
+12.5g/dl
+13.5g/dl
+Don't Know
+158 (41.7)
+211 (44.6)
+72 (48)
+55 (23.9)
+94 (24.8)
+103 (21.8)
+33 (22)
+155 (67.4)
+127 (33.5)
+159 (33.6)
+45 (30)
+20 (8.7)
+379 (100)
+473 (100)
+150 (100)
+230 (100)
+Minimum Hemoglobin for female donor?
+0.000 178.247
+A
+B
+AB
+O
+8 (6.5)
+10 (18.9)
+18 (24.3)
+460 (46.8)
+104 (84.6)
+35 (66)
+32 (43.2)
+214 (21.8)
+11 (8.9)
+8 (15.1)
+24 (32.4)
+308 (31.4)
+123 (100)
+53 (100)
+74 (100)
+982 (100)
+Which Blood type is universal donor?
+0.000 243.029
+A
+B
+AB
+O
+8 (7.4)
+13 (16.9)
+458 (52.5)
+17 (9.8)
+79 (73.1)
+55 (71.4)
+123 (14.1)
+128 (73.6)
+21 (19.4)
+9 (11.7)
+292 (33.4)
+29 (16.7)
+108 (100)
+77 (100)
+873 (100)
+174 (100)
+Which blood type is universal recipient?
+0.000 421.077
+24.74%
+62.98%
+12.29%
+60
+40
+20
+0
+Percent
+Total Knowledge of the Participant
+Poor Knowledge
+Moderate Knwoledge
+Good Knwoledge
+Figure 1: Total Knowledge of the Participants
+Comparison of attitudes towards blood donation among 
+participants from medical, non-medical, and allied health 
+sciences backgrounds, including corresponding chi-
+square values and p-values for each variable, is presented 
+in table 3.
+Variables
+Medical
+ (%)
+2
+X -
+Value
+P-
+Value
+Agree
+Disagree
+243 (34.4)
+253 (48.2)
+Non-
+Medical (%)
+227 (32.1)
+158 (30.1)
+Do you believe the best way to donate blood is at the request of relatives?
+Allied Health 
+Sciences (%)
+237 (33.5)
+114 (21.8)
+Total 
+(%)
+707 (100)
+525 (100) 0.000 29.426
+Agree
+Disagree
+120 (29.1)
+376 (45.9)
+142 (34.5)
+243 (29.6)
+Do you think that the best way to donate blood is through paid donations?
+150 (36.4)
+201 (24.5)
+412 (100)
+820 (100) 0.000 34.727
+Do you think people who donate blood should receive something 
+in exchange?
+Agree
+Disagree
+120 (29.1)
+376 (45.9)
+142 (34.5)
+243 (29.6)
+150 (36.4)
+201 (24.5)
+412 (100)
+820 (100) 0.000 34.727
+Agree
+Disagree
+233 (41.6)
+263 (39.1)
+148 (26.4)
+237 (35.3)
+Do you believe people who donate blood can contract diseases?
+179 (32)
+172 (25.6)
+560 (100)
+672 (100) 0.002 12.449
+Agree
+Disagree
+297 (46)
+199 (33.9)
+156 (24.2)
+229 (39)
+Do you think people who donate blood become temporarily weakened?
+192 (29.8)
+159 (27.1)
+645 (100)
+587 (100) 0.000 33.651
+Agree
+Disagree
+202 (33.3)
+174 (28.7)
+211 (33.7)
+294 (47)
+Do you donate blood to get free investigation?
+0.000 54.159
+230 (38)
+121 (19.3)
+606 (100)
+626 (100)
+Agree
+Disagree
+433 (42.8)
+63 (28.5)
+302 (29.9)
+83 (37.6)
+Do you think blood donation saves lives?
+0.000 15.472
+276 (27.3)
+75 (33.9)
+1011 (100)
+221 (100)
+Agree
+Disagree
+415 (41.7)
+81 (34.3)
+308 (30.9)
+77 (32.6)
+Do you consider blood donation a moral activity?
+0.088
+4.865
+273 (27.4)
+78 (33.1)
+996 (100)
+236 (100)
+Yes
+No
+261 (52.9)
+235 (31.8)
+125 (25.4)
+260 (35.2)
+Have you ever donated blood before?
+0.000 55.256
+107 (21.7)
+244 (33)
+493 (100)
+739 (100)
+Agree
+Disagree
+352 (42.5)
+144 (35.7)
+256 (30.9)
+129 (32)
+Do you believe people with knowledge donate more often?
+0.046
+6.145
+221 (26.7)
+130 (32.2)
+828 (100)
+403 (100)
+Do you think young people should donate blood more frequently than 
+older individuals?
+Agree
+Disagree
+406 (41.7)
+90 (34.7)
+300 (30.8)
+85 (32.8)
+267 (27.4)
+84 (32.4)
+973 (100)
+259 (100) 0.104
+4.521
+Do you think the best way to donate blood is through voluntary 
+unpaid methods?
+Agree
+Disagree
+378 (45.1)
+118 (30)
+204 (24.3)
+181 (46.1)
+257 (30.6)
+94 (23.9)
+839 (100)
+393 (100) 0.000 59.729
+Prior to blood donation, should individuals truthfully disclose their 
+health status?
+Agree
+Disagree
+424 (47.5)
+72 (21.2)
+235 (26.3)
+150 (44.1)
+233 (26.1)
+118 (34.7)
+892 (100)
+340 (100) 0.000 73.727
+Do you feel apprehensive about learning your blood proïle results 
+during donation?
+337 (46.2)
+160 (31.9)
+218 (29.9)
+166 (33.1)
+175 (24)
+176 (35.1)
+730 (100)
+502 (100) 0.000 28.875
+Yes
+No
+182 (56)
+314 (34.6)
+75 (32.1)
+310 (34.2)
+Are you currently ït to donate blood?
+0.000 45.476
+68 (20.9)
+283 (31.2)
+325 (100)
+907 (100)
+Yes
+No
+86 (43.9)
+410 (39.6)
+58 (29.6)
+327 (31.6)
+Would you consider donating blood in future?
+0.528
+1.277
+52 (26.5)
+299 (28.9)
+196 (100)
+1036 (100)
+Yes
+No
+Yes
+No
+325 (43.7)
+171 (35)
+231 (31)
+154 (31.6)
+Are you afraid of needles?
+0.002 12.333
+188 (25.3)
+163 (33.4)
+744 (100)
+488 (100)
+Yes
+No
+233 (41.2)
+263 (39.5)
+211 (37.3)
+174 (26.1)
+Is it possible for donated blood to be sold?
+0.000 30.070
+122 (21.6)
+229 (34.4)
+566 (100)
+666 (100)
+Yes
+No
+154 (47.8)
+342 (37.6)
+84 (26.1)
+301 (33.1)
+Have you encouraged anyone to donate blood?
+0.005 10.802
+84 (26.1)
+267 (29.3)
+322 (100)
+910 (100)
+
+12.10%, dissatisfaction with preventive measures and 
+uncertainty about donation locations were cited by 10.10% 
+and 9.60%, respectively. Findings are summarized in 
+ïgure2. 
+awareness among our student population. Furthermore, 
+both Nigerian and Pakistani students displayed positive 
+attitudes and eagerness towards participating in blood 
+donation in the future [13]. The same ïndings of low level of 
+knowledge and a positive attitude were also found in 
+another study conducted in Malaysia [14]. Another study 
+from North India involving 235 students concluded that the 
+mean overall knowledge score was 74.4% with 95.7% of the 
+participants aware of their blood group whereas in our 
+study 82.3% of the participants knew their blood types. The 
+same study showed that the practice of blood donation 
+among the students of north India was as low as 22.9% and 
+in another research conducted in Southeast Nigeria 84.7% 
+of the participants had knowledge of their blood groups [15, 
+16]. A study conducted in Saudi Arabia found that students 
+exhibited a commendable level of understanding regarding 
+blood donations. Concerning motivational factors, one 
+aspect highlighted was the possession of a blood donor 
+certiïcate, which was reported among 47.8% of Saudi 
+students and only 7.2% of Pakistani students [17]. A study 
+conducted in Iraq revealed a notable gap in knowledge 
+between medical and non-medical students. Despite their 
+positive attitudes, there was a low reported incidence of 
+previous blood transfusions among them [18]. Regarding 
+the practices of blood donation 59.8% of our participants 
+had previously donated blood, while in a study conducted in 
+Egypt the rate of previous blood donations was only 35.1% 
+among the participants, the same rate (34.8%) was also 
+found in a multi centric study of Italy [19, 20]. 
+21
+Copyright © 2024. PBMJ, Published by Crosslinks International Publishers
+PBMJ VOL. 7 Issue. 4 April 2024
+Zahir S et al.,
+ DOI: https://doi.org/10.54393/pbmj.v7i04.1068
+Blood Donation Perceptions in Peshawar Undergraduates
+Figure 2: Barriers towards Blood Donations
+The study found that 22.10% donated blood to save lives, 
+19.40% to help friends and family, and 17.20% for self-
+satisfaction. Figure 3; illustrate the varied motivations 
+behind blood donation.
+Figure 3: Motivational Factors towards Blood Donation
+D I S C U S S I O N
+Our research involved 1232 students from diverse 
+academic backgrounds and colleges in Peshawar. The rate 
+of blood donation among these students was 59.8%, which 
+aligned with a separate study conducted in Bangladesh 
+involving 201 students, where the frequency was recorded 
+at 50.74%. Additionally, within the same study, it was 
+observed that male students exhibited a higher frequency 
+of blood donation, approximately 80.39% in Bangladesh 
+and 70.9% in our study [11]. Likewise, in a national study 
+conducted in Faisalabad, obstacles to blood donation were 
+identiïed, and these barriers were consistent with those 
+revealed in our own study. They encompassed concerns 
+such as fear, limited proximity to collection facilities, time 
+constraints, and a shared motivating factor centered on 
+the desire to save lives [12]. Similarly, in another study 
+conducted with students in Nigeria, there was a higher level 
+of knowledge concerning blood donation compared to our 
+study. For example, 86.7% of Nigerian students were aware 
+that 500ml of blood is typically taken during each donation, 
+whereas only 54.8% of our students had this 
+understanding. This indicates the importance of raising 
+C O N C L U S I O N S
+The study reveals that Peshawar students have a moderate 
+understanding of blood donation, with medical students 
+showing more knowledge than those in allied health 
+sciences and non-medical ïelds. Although knowledge 
+levels vary, the overall attitude towards blood donation is 
+positive, and many participants have donated blood before.
+S o u r c e o f F u n d i n g
+The authors received no ïnancial support for the research, 
+authorship and/or publication of this article.
+C o n i c t s o f I n t e r e s t
+The authors declare no conðict of interest.
+A u t h o r s C o n t r i b u t i o n
+Conceptualization: SZ, KK, SM
+Methodology: SZ, KK, WK, HK, IK
+Formal analysis: SZ, KK, MA, WK, HK, IK, SM, JS
+Writing, review and editing: SZ, KK, MA, SM, JS
+All authors have read and agreed to the published version of 
+the manuscript
+
+R E F E R E N C E S
+Ahmed Z, Zafar M, Khan AA, Anjum MU, Siddiqui MA. 
+Knowledge, attitude and practices about blood 
+donation among undergraduate medical students in 
+Karachi. Journal of Infectious Diseases and Therapy. 
+2014 Mar. doi: 10.4172/2332-0877.1000134.
+Salma N. Perceptions of blood donation among the 
+students of Jahangirnagar University, Bangladesh. 
+Asian Journal of Medical and Biological Research. 
+2021 Dec, 7(4), 339-347. doi: 10.3329/ajmbr.v7i4.5761 
+4.
+Tariq S and Jawed S. Knowledge and attitude of blood 
+donation among female medical students in 
+Faisalabad. The Journal of the Pakistan Medical 
+Association. 2018 Jan; 68(1): 65-70.
+Ugwu NI, Oti WJ, Ugwu CN, Uneke CJ. Voluntary non-
+remunerated blood donation: Awareness, 
+perception, and attitude among potential blood 
+donors in Abakaliki, Nigeria. Nigerian Journal of 
+Clinical Practice. 2019 Nov; 22(11): 1509-15. doi: 
+10.4103/njcp.njcp_159_19.
+Japar S, Yahya NA, Raman RA, Sani AM, Halain AA, 
+Geok K et al. Knowledge, Attitude and Practice of 
+Blood Donation among Undergraduate Students in a 
+Public University, Malaysia. Research Journal of 
+Pharmacy and Technology. 2018; 11(8): 3478-82. doi: 
+10.5958/0974-360X.2018.00642.X.
+Chauhan R, Kumar R, Thakur S. A study to assess the 
+knowledge, attitude, and practices about blood 
+donation among medical students of a medical 
+college in North India. Journal of Family Medicine and 
+Primary Care. 2018 Jul; 7(4): 693-7. doi: 10.4103/jfmpc 
+.jfmpc_54_17.
+Ossai EN, Eze NC, Chukwu O, Uguru UA, Ukpai EC, 
+Ihere E et al. Determinants of practice of blood 
+donation among undergraduate students of Ebonyi 
+State University Abakaliki, Southeast Nigeria. Arch 
+Community Med Public Health. 2018 Jan; 4(1): 001-7. 
+doi: 10.17352/2455-5479.000032.
+Alsalmi MA, Almalki HM, Alghamdi AA, Aljasir BA. 
+Knowledge, attitude and practice of blood donation 
+among health professions students in Saudi Arabia; A 
+cross-sectional study. Journal of Family Medicine 
+and Primary Care. 2019 Jul; 8(7): 2322-7. doi: 10.4103/ 
+jfmpc.jfmpc_415_19.
+Al-Asadi JN and Al-Yassen AQ. Knowledge, attitude 
+and practice of blood donation among university 
+students in Basrah, Iraq: a comparison between 
+medical and non-medical students. Asian Journal of 
+Medical Sciences. 2018 Oct; 9(6): 62-7. doi: 10.3126/ 
+ajms.v9i6.20904.
+Eshak ES, Ghazawy ER, Abd-El Rahman TA, Hafez SM. 
+Crossing the wide gap between positive attitude 
+Waheed U, Azmat M, Zaheer HA. Knowledge, attitude 
+and practices towards blood donation in Pakistan: a 
+nationwide survey. Hematology and Transfusion 
+International Journal. 2015 Oct; 1(4): 00018. doi: 10.15 
+406/htò.2015.01.00018.
+Faqah A, Moiz B, Shahid F, Ibrahim M, Raheem A. 
+Assessment of blood donation intention among 
+medical students in Pakistan-An application of 
+theory of planned behavior. Transfusion and 
+Apheresis Science. 2015 Dec; 53(3): 353-9. doi: 10.101 
+6/j.transci.2015.07.003.
+Mumtaz Z, Bowen S, Mumtaz R. Meanings of blood, 
+bleeding and blood donations in Pakistan: 
+implications for national vs global safe blood supply 
+policies. Health Policy and Planning. 2012 Mar; 27(2): 
+147-55. doi: 10.1093/heapol/czr016.
+Ahmed M, Saeed M, Waheed U, Mujtaba A, Hanif A, 
+Khalid A et al. Perception of blood donation among 
+pakistani youth. Pakistan Armed Forces Medical 
+Journal. 2020 Oct; 70(5): 1360-65.
+Tagny CT, Diarra A, Yahaya R, Hakizimana M, 
+Nguessan A, Mbensa G et al. Characteristics of blood 
+donors and donated blood in sub‐Saharan 
+Francophone Africa. Transfusion. 2009 Aug; 49(8): 
+1592-9. doi: 10.1111/j.1537-2995.2009.02137.x.
+Kowsalya V, Vòayakumar R, Chidambaram R, 
+Srikumar R, Reddy EP, Latha S et al. A study on 
+knowledge, attitude and practice regarding voluntary 
+blood donation among medical students in 
+Puducherry, India. Pakistan journal of biological 
+sciences: Pakistan Journal of Biological Sciences. 
+2013 May; 16(9): 439-42. doi: 10.3923/pjbs.2013.439.4 
+42.
+Baig M, Habib H, Haji AH, Alsharief FT, Noor AM, Makki 
+RG et al. Knowledge, misconceptions and 
+motivations towards blood donation among 
+university students in KSA. Pakistan Journal of 
+Medical Sciences. 2013 Nov; 29(6): 1295. doi: 10.12669 
+/pjms.296.4137.
+Bukhari N, Sharif N, Ali A, Majid A, Rehman WU. 
+Understanding the modern sociology of blood 
+donation, a retrospective study of voluntary blood 
+donors belonging to district Attock Punjab, Pakistan. 
+Journal of University Medical & Dental College. 2022 
+Aug; 13(3): 417-21.
+Mecha A and Erchafo B. Blood donation intentions 
+and predictors among Hosanna town dwellers, south 
+nation nationality peoples region, Ethiopia. Journal 
+of Family Medicine and Primary Care. 2022 Sep; 11(9): 
+5320-6. doi: 10.4103/jfmpc.jfmpc_1287_21.
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[1]
+  
+[2]
+[3]
+[4]
+[5]
+ [6]
+[7]
+[8]
+[9]
+22
+Copyright © 2024. PBMJ, Published by Crosslinks International Publishers
+PBMJ VOL. 7 Issue. 4 April 2024
+Zahir S et al.,
+ DOI: https://doi.org/10.54393/pbmj.v7i04.1068
+Blood Donation Perceptions in Peshawar Undergraduates
+
+towards blood donation and its poor practice among 
+university students: can knowledge and 
+demographic characteristics help? Journal of Public 
+Health. 2019 Jun; 27: 329-37. doi: 10.1007/s10389-
+018-0954-0.
+Cicolini G, Comparcini D, Alïeri S, Zito E, Marta E, 
+Tomietto M et al. Nursing students' knowledge and 
+attitudes of blood donation: A multicentre study. 
+Journal of Clinical Nursing. 2019 May; 28(9-10): 1829-
+38. doi: 10.1111/jocn.14792.
+[20]
+23
+Copyright © 2024. PBMJ, Published by Crosslinks International Publishers
+PBMJ VOL. 7 Issue. 4 April 2024
+Zahir S et al.,
+ DOI: https://doi.org/10.54393/pbmj.v7i04.1068
+Blood Donation Perceptions in Peshawar Undergraduates

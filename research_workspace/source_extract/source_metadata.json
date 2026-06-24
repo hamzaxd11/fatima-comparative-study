@@ -1,0 +1,322 @@
+{
+  "source_file": "D:\\Work\\fatima\\study_comparison\\abstract research.docx",
+  "paragraph_count": 117,
+  "table_count": 5,
+  "tables": [
+    [
+      [
+        "Sr #",
+        "Contents",
+        "Page"
+      ],
+      [
+        "1",
+        "Introduction",
+        "1"
+      ],
+      [
+        "2",
+        "Rationale",
+        "3"
+      ],
+      [
+        "3",
+        "Objectives",
+        "4"
+      ],
+      [
+        "4",
+        "Operational Definitions",
+        "4"
+      ],
+      [
+        "5",
+        "Methodology",
+        "5"
+      ],
+      [
+        "6",
+        "Plan – Gantt Chart",
+        "7"
+      ],
+      [
+        "7",
+        "Annexure I- Questionnaire",
+        "8"
+      ],
+      [
+        "8",
+        "Annexure II- Consent Form",
+        "10"
+      ],
+      [
+        "9",
+        "References",
+        "13"
+      ]
+    ],
+    [
+      [
+        "Activity",
+        "JULY",
+        "AUGUST",
+        "SEPTEMBER",
+        "OCTOBER",
+        "NOVEMBER",
+        "DECEMBER"
+      ],
+      [
+        "Literature Review",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Synopsis Writing",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "IRB Approval",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Data Collection",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Data Analysis",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Final Research Paper",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    [
+      [
+        "Statement",
+        "Strongly Agree",
+        "Agree",
+        "Neutral",
+        "Disagree",
+        "Strongly Disagree"
+      ],
+      [
+        "I believe blood donation is a moral and social responsibility.",
+        "☐",
+        "☐",
+        "☐",
+        "☐",
+        "☐"
+      ],
+      [
+        "I would donate blood if a friend or relative needed it.",
+        "☐",
+        "☐",
+        "☐",
+        "☐",
+        "☐"
+      ],
+      [
+        "I would donate blood even to someone I do not know.",
+        "☐",
+        "☐",
+        "☐",
+        "☐",
+        "☐"
+      ],
+      [
+        "I am afraid of needles which prevents me from donating blood.",
+        "☐",
+        "☐",
+        "☐",
+        "☐",
+        "☐"
+      ],
+      [
+        "I am concerned that donating blood may cause anemia or blood borne diseases.",
+        "☐",
+        "☐",
+        "☐",
+        "☐",
+        "☐"
+      ],
+      [
+        "I feel proud when I donate blood.",
+        "☐",
+        "☐",
+        "☐",
+        "☐",
+        "☐"
+      ],
+      [
+        "Blood donation should be made compulsory for healthy adults.",
+        "☐",
+        "☐",
+        "☐",
+        "☐",
+        "☐"
+      ],
+      [
+        "I am more likely to donate blood if I get a reward (certificate/gift).",
+        "☐",
+        "☐",
+        "☐",
+        "☐",
+        "☐"
+      ],
+      [
+        "I am afraid that my blood can be misused or sold",
+        "☐",
+        "☐",
+        "☐",
+        "☐",
+        "☐"
+      ]
+    ],
+    [
+      [
+        "Question",
+        "Correct Answer",
+        "% Correct (n)"
+      ],
+      [
+        "Minimum age to donate blood",
+        "18 years",
+        "88.5% (177)"
+      ],
+      [
+        "Frequency of donation for healthy adult",
+        "Once in 3 months",
+        "58.0% (116)"
+      ],
+      [
+        "Minimum weight to donate blood",
+        "50 kg",
+        "52.5% (105)"
+      ],
+      [
+        "Benefits of blood donation (selected positive only: saves lives and/or helps generate new blood cells, no negative)",
+        "Positive benefits only",
+        "78.0% (156)"
+      ],
+      [
+        "Can a person with cold/infection donate?",
+        "No",
+        "82.5% (165)"
+      ],
+      [
+        "Voluntary blood is...",
+        "Safer",
+        "72.0% (144)"
+      ],
+      [
+        "Donors tested for infections (HIV, hepatitis)?",
+        "Yes",
+        "84.0% (168)"
+      ]
+    ],
+    [
+      [
+        "Statement",
+        "Strongly Agree (%)",
+        "Agree (%)",
+        "Neutral (%)",
+        "Disagree (%)",
+        "Strongly Disagree (%)"
+      ],
+      [
+        "Blood donation is a moral/social responsibility",
+        "48.5",
+        "38.0",
+        "9.5",
+        "3.5",
+        "0.5"
+      ],
+      [
+        "Would donate for friend/relative",
+        "62.0",
+        "30.5",
+        "5.0",
+        "2.0",
+        "0.5"
+      ],
+      [
+        "Would donate to stranger",
+        "42.5",
+        "35.0",
+        "15.5",
+        "6.0",
+        "1.0"
+      ],
+      [
+        "Afraid of needles (reversed)",
+        "12.0 (original SA)",
+        "18.5 (A)",
+        "22.0 (N)",
+        "30.5 (D)",
+        "17.0 (SD)"
+      ],
+      [
+        "Concerned about health harm (reversed)",
+        "8.5 (original SA)",
+        "15.0 (A)",
+        "20.5 (N)",
+        "35.0 (D)",
+        "21.0 (SD)"
+      ],
+      [
+        "Feel proud when donating",
+        "55.5",
+        "32.0",
+        "9.0",
+        "3.0",
+        "0.5"
+      ],
+      [
+        "Should be compulsory for healthy adults",
+        "28.0",
+        "30.5",
+        "22.5",
+        "14.0",
+        "5.0"
+      ],
+      [
+        "More likely if rewarded",
+        "25.5",
+        "32.0",
+        "20.0",
+        "15.5",
+        "7.0"
+      ]
+    ]
+  ]
+}

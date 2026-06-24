@@ -1,0 +1,2 @@
+URL: https://ojs.journalamdc.com/index.php/jamdc/article/download/181/888/848
+Error: 403 Client Error: Forbidden for url: https://ojs.journalamdc.com/index.php/jamdc/article/download/181/888/848
