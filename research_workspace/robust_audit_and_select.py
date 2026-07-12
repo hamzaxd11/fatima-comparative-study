@@ -18,7 +18,23 @@ TEXTS = ROOT / "research_workspace" / "paper_text"
 for directory in [PAPERS, PAGES, TEXTS]:
     directory.mkdir(parents=True, exist_ok=True)
 
-CUTOFF = date(2022, 6, 24)
+CUTOFF = date(2022, 7, 12)
+
+PUBLISHER_DATES = {
+    "10.2147/jbm.s446697": "2024-11-26",
+}
+
+PUBLISHER_PDF_URLS = {
+    "10.71000/faq39r22": "https://insightsjhr.com/index.php/home/article/view/345/363",
+    "10.52131/pjhss.2025.v13i4.2998": "https://journals.internationalrasd.org/index.php/pjhss/article/view/2998/1965",
+}
+
+STUDY_COUNTRIES = {
+    "10.1038/s41598-024-58284-4": [
+        "DZ", "BH", "EG", "GH", "IN", "IQ", "JO", "LY",
+        "MA", "PK", "PS", "SA", "SD", "SY", "TR", "YE",
+    ],
+}
 
 SELECTED_TITLES = [
     "KNOWLEDGE, ATTITUDE AND PRACTICE OF BLOOD DONATION AMONG MEDICAL STUDENTS",
@@ -77,6 +93,20 @@ def verify_doi(doi: str | None) -> dict:
         message = crossref.get("message") or {}
         result["crossref_title"] = " ".join(message.get("title") or [])
         result["crossref_container"] = " ".join(message.get("container-title") or [])
+        result["crossref_authors"] = [
+            author.get("name") or " ".join(part for part in [author.get("given"), author.get("family")] if part)
+            for author in message.get("author") or []
+            if author.get("name") or author.get("given") or author.get("family")
+        ]
+        date_parts = ((message.get("published") or {}).get("date-parts") or [[]])[0]
+        if date_parts:
+            year = int(date_parts[0])
+            result["crossref_publication_year"] = year
+            result["crossref_publication_date_precision"] = ["year", "month", "day"][min(len(date_parts), 3) - 1]
+            if len(date_parts) > 1:
+                result["crossref_publication_month"] = int(date_parts[1])
+            if len(date_parts) > 2:
+                result["crossref_publication_date"] = date(year, int(date_parts[1]), int(date_parts[2])).isoformat()
 
     try:
         response = requests.get(f"https://doi.org/{doi}", allow_redirects=True, timeout=45, headers={"User-Agent": "Mozilla/5.0"})
@@ -90,7 +120,7 @@ def verify_doi(doi: str | None) -> dict:
 
 
 def fetch_page(item: dict, slug: str) -> dict:
-    url = item.get("url") or (f"https://doi.org/{item['doi']}" if item.get("doi") else None)
+    url = f"https://doi.org/{item['doi']}" if item.get("doi") else item.get("url")
     if not url:
         return {"page_status": "no_url"}
     try:
@@ -110,7 +140,19 @@ def fetch_page(item: dict, slug: str) -> dict:
 
 
 def download_pdf(item: dict, slug: str) -> dict:
-    url = item.get("pdf_url")
+    existing = PAPERS / f"{slug}.pdf"
+    if existing.exists():
+        result = {"pdf_status": "existing", "pdf_path": str(existing.relative_to(ROOT))}
+        try:
+            doc = fitz.open(existing)
+            text = "\n".join(page.get_text() for page in doc)
+            text_path = TEXTS / f"{slug}.txt"
+            text_path.write_text(text, encoding="utf-8", errors="ignore")
+            result.update({"pdf_pages": doc.page_count, "pdf_text_path": str(text_path.relative_to(ROOT)), "pdf_text_chars": len(text)})
+        except Exception as exc:  # noqa: BLE001
+            result["pdf_extract_error"] = str(exc)
+        return result
+    url = PUBLISHER_PDF_URLS.get((item.get("doi") or "").lower()) or item.get("pdf_url")
     if not url and item.get("doi"):
         # Some DOI landing pages expose PDFs poorly; use explicit URL only to avoid false downloads.
         return {"pdf_status": "no_pdf_url"}
@@ -207,10 +249,19 @@ def main() -> None:
         doi_result = verify_doi(item.get("doi"))
         page_result = fetch_page(item, slug)
         pdf_result = download_pdf(item, slug)
-        pub_date = date.fromisoformat(item["publication_date"])
+        verified_date = PUBLISHER_DATES.get((item.get("doi") or "").lower()) or doi_result.get("crossref_publication_date") or item["publication_date"]
+        pub_date = date.fromisoformat(verified_date)
         enriched = dict(item)
+        if doi_result.get("crossref_authors"):
+            enriched["authors"] = doi_result["crossref_authors"]
+        study_countries = STUDY_COUNTRIES.get((item.get("doi") or "").lower())
+        if study_countries:
+            enriched["affiliation_countries"] = enriched.get("countries", [])
+            enriched["countries"] = study_countries
+            enriched["country_metadata_note"] = "Study countries from the full-text Methods; affiliation countries retained separately."
         enriched.update(
             {
+                "publication_date": verified_date,
                 "region_class": classify_region(item),
                 "within_4_year_window": pub_date >= CUTOFF,
                 "doi_verification": doi_result,

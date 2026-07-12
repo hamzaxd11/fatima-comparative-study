@@ -6,7 +6,7 @@
     "publication_date": "2023-12-29",
     "year": 2023,
     "authors": [
-      "Sara N. Amin",
+      "Sara Amin",
       "Seema Hasnain",
       "Zainab Batool",
       "Ashir Mughal"
@@ -25,23 +25,37 @@
       "doi": "10.51127/jamdc5i4oa06",
       "handle_valid": true,
       "crossref_valid": true,
-      "resolver_status": 403,
+      "resolver_status": 200,
       "resolved_url": "https://ojs.journalamdc.com/index.php/jamdc/article/view/181/888",
       "handle_response_code": 1,
       "crossref_title": "KNOWLEDGE,  ATTITUDE  AND  PRACTICES  REGARDING  BLOOD DONATION  AMONG  MEDICAL  STUDENTS  OF  A  PRIVATE MEDICAL COLLEGE, LAHORE",
       "crossref_container": "Journal of Akhtar Saeed Medical &amp; Dental College",
-      "resolver_ok": false
+      "crossref_authors": [
+        "Sara Amin",
+        "Seema Hasnain",
+        "Zainab Batool",
+        "Ashir Mughal"
+      ],
+      "crossref_publication_year": 2023,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 12,
+      "crossref_publication_date": "2023-12-29",
+      "resolver_ok": true
     },
     "page_fetch": {
-      "page_status_code": 403,
-      "page_final_url": "https://ojs.journalamdc.com/index.php/jamdc/article/view/181/888"
+      "page_status_code": 200,
+      "page_final_url": "https://ojs.journalamdc.com/index.php/jamdc/article/view/181/888",
+      "page_text_path": "research_workspace\\article_pages\\2023-12-29_KNOWLEDGE_ATTITUDE_AND_PRACTICES_REGARDING_BLOOD_DONATION_AMONG_MEDICAL_STUDENTS_OF_A_PRIVATE_MEDICA.txt",
+      "page_chars": 293
     },
     "pdf_fetch": {
-      "pdf_status_code": 403,
-      "pdf_url": "https://ojs.journalamdc.com/index.php/jamdc/article/download/181/888/848",
-      "pdf_status": "http_error"
+      "pdf_status": "existing",
+      "pdf_path": "research_workspace\\papers_deep\\2023-12-29_KNOWLEDGE_ATTITUDE_AND_PRACTICES_REGARDING_BLOOD_DONATION_AMONG_MEDICAL_STUDENTS_OF_A_PRIVATE_MEDICA.pdf",
+      "pdf_pages": 11,
+      "pdf_text_path": "research_workspace\\paper_text\\2023-12-29_KNOWLEDGE_ATTITUDE_AND_PRACTICES_REGARDING_BLOOD_DONATION_AMONG_MEDICAL_STUDENTS_OF_A_PRIVATE_MEDICA.txt",
+      "pdf_text_chars": 29238
     },
-    "evidence_status": "abstract_and_doi_checked"
+    "evidence_status": "full_text_pdf_checked"
   },
   {
     "source": "Crossref, OpenAlex, SemanticScholar",
@@ -80,18 +94,30 @@
       "handle_response_code": 1,
       "crossref_title": "Exploring Blood Donation: Perspectives among Undergraduate Students in Peshawar, Pakistan",
       "crossref_container": "Pakistan BioMedical Journal",
+      "crossref_authors": [
+        "Salman Zahir",
+        "Khansa Khan",
+        "Muhammad Atif",
+        "Wisal Khan",
+        "Haseeb Khan",
+        "Imad Khan",
+        "Somia Mazhar",
+        "Jamal Shah"
+      ],
+      "crossref_publication_year": 2024,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 4,
+      "crossref_publication_date": "2024-04-30",
       "resolver_ok": true
     },
     "page_fetch": {
       "page_status_code": 200,
       "page_final_url": "https://pakistanbmj.com/journal/index.php/pbmj/article/view/1068",
       "page_text_path": "research_workspace\\article_pages\\2024-04-30_Exploring_Blood_Donation_Perspectives_among_Undergraduate_Students_in_Peshawar_Pakistan.txt",
-      "page_chars": 13693
+      "page_chars": 13713
     },
     "pdf_fetch": {
-      "pdf_status_code": 200,
-      "pdf_url": "https://pakistanbmj.com/journal/index.php/pbmj/article/download/1068/802",
-      "pdf_status": "downloaded",
+      "pdf_status": "existing",
       "pdf_path": "research_workspace\\papers_deep\\2024-04-30_Exploring_Blood_Donation_Perspectives_among_Undergraduate_Students_in_Peshawar_Pakistan.pdf",
       "pdf_pages": 6,
       "pdf_text_path": "research_workspace\\paper_text\\2024-04-30_Exploring_Blood_Donation_Perspectives_among_Undergraduate_Students_in_Peshawar_Pakistan.txt",
@@ -129,24 +155,39 @@
       "doi": "10.62118/jmmc.v15i1.465",
       "handle_valid": true,
       "crossref_valid": true,
-      "resolver_status": null,
-      "resolved_url": null,
+      "resolver_status": 200,
+      "resolved_url": "https://jmmc.mmc.edu.pk/index.php/JMMC/article/view/465",
       "handle_response_code": 1,
       "crossref_title": "Blood Donation awareness and implementation among Undergraduate Medical Students of Sindh, Pakistan.",
       "crossref_container": "JMMC",
-      "resolver_error": "HTTPSConnectionPool(host='jmmc.mmc.edu.pk', port=443): Max retries exceeded with url: /index.php/JMMC/article/view/465 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001F7BC2F8AD0>, 'Connection to jmmc.mmc.edu.pk timed out. (connect timeout=45)'))",
-      "resolver_ok": false
+      "crossref_authors": [
+        "Kanwal Abbas Bhatti",
+        "Dilshad Fatima",
+        "Hassamullah Shaikh",
+        "Fahmida Gul",
+        "Nayab Qazi",
+        "Barkha Goswami"
+      ],
+      "crossref_publication_year": 2024,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 10,
+      "crossref_publication_date": "2024-10-06",
+      "resolver_ok": true
     },
     "page_fetch": {
-      "page_status": "error",
-      "page_error": "HTTPSConnectionPool(host='jmmc.mmc.edu.pk', port=443): Max retries exceeded with url: /index.php/JMMC/article/view/465 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001F7BC2F8770>, 'Connection to jmmc.mmc.edu.pk timed out. (connect timeout=60)'))"
+      "page_status_code": 200,
+      "page_final_url": "https://jmmc.mmc.edu.pk/index.php/JMMC/article/view/465",
+      "page_text_path": "research_workspace\\article_pages\\2024-10-06_Blood_Donation_awareness_and_implementation_among_Undergraduate_Medical_Students_of_Sindh_Pakistan.txt",
+      "page_chars": 5436
     },
     "pdf_fetch": {
-      "pdf_status": "error",
-      "pdf_error": "HTTPSConnectionPool(host='jmmc.mmc.edu.pk', port=443): Max retries exceeded with url: /index.php/JMMC/article/download/465/308 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001F7BC2F95E0>, 'Connection to jmmc.mmc.edu.pk timed out. (connect timeout=90)'))",
-      "pdf_url": "https://jmmc.mmc.edu.pk/index.php/JMMC/article/download/465/308"
+      "pdf_status": "existing",
+      "pdf_path": "research_workspace\\papers_deep\\2024-10-06_Blood_Donation_awareness_and_implementation_among_Undergraduate_Medical_Students_of_Sindh_Pakistan.pdf",
+      "pdf_pages": 5,
+      "pdf_text_path": "research_workspace\\paper_text\\2024-10-06_Blood_Donation_awareness_and_implementation_among_Undergraduate_Medical_Students_of_Sindh_Pakistan.txt",
+      "pdf_text_chars": 25588
     },
-    "evidence_status": "abstract_and_doi_checked"
+    "evidence_status": "full_text_pdf_checked"
   },
   {
     "source": "Crossref, EuropePMC, OpenAlex",
@@ -179,6 +220,16 @@
       "handle_response_code": 1,
       "crossref_title": "Effect of educational interventions addressing blood groups and donation aspects on the knowledge and attitude of allied health sciences students",
       "crossref_container": "Pakistan Journal of Medical Sciences",
+      "crossref_authors": [
+        "Nazish Saqlain",
+        "Hafsa Habib",
+        "Shazia Riaz",
+        "Sidra Hareem"
+      ],
+      "crossref_publication_year": 2024,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 10,
+      "crossref_publication_date": "2024-10-17",
       "resolver_ok": true
     },
     "page_fetch": {
@@ -188,9 +239,7 @@
       "page_chars": 4327
     },
     "pdf_fetch": {
-      "pdf_status_code": 200,
-      "pdf_url": "https://europepmc.org/articles/PMC11568730?pdf=render",
-      "pdf_status": "downloaded",
+      "pdf_status": "existing",
       "pdf_path": "research_workspace\\papers_deep\\2024-10-17_Effect_of_educational_interventions_addressing_blood_groups_and_donation_aspects_on_the_knowledge_an.pdf",
       "pdf_pages": 6,
       "pdf_text_path": "research_workspace\\paper_text\\2024-10-17_Effect_of_educational_interventions_addressing_blood_groups_and_donation_aspects_on_the_knowledge_an.txt",
@@ -202,14 +251,14 @@
     "source": "OpenAlex",
     "query": "knowledge attitude practice blood donation medical students Pakistan",
     "title": "Blood Donation: Fears and Myths in Healthcare Workers of the Future",
-    "publication_date": "2024-11-01",
+    "publication_date": "2024-11-26",
     "year": 2024,
     "authors": [
       "Maham Arshad",
       "Ayesha Ellahi",
       "Fahad Ahmed",
       "Javaid Usman",
-      "Saleem Ahmed Khan"
+      "Saleem Khan"
     ],
     "venue": "Journal of Blood Medicine",
     "doi": "10.2147/jbm.s446697",
@@ -232,6 +281,16 @@
       "handle_response_code": 1,
       "crossref_title": "Blood Donation: Fears and Myths in Healthcare Workers of the Future",
       "crossref_container": "Journal of Blood Medicine",
+      "crossref_authors": [
+        "Maham Arshad",
+        "Ayesha Ellahi",
+        "Fahad Ahmed",
+        "Javaid Usman",
+        "Saleem Khan"
+      ],
+      "crossref_publication_year": 2024,
+      "crossref_publication_date_precision": "month",
+      "crossref_publication_month": 11,
       "resolver_ok": true
     },
     "page_fetch": {
@@ -241,9 +300,7 @@
       "page_chars": 20456
     },
     "pdf_fetch": {
-      "pdf_status_code": 200,
-      "pdf_url": "https://www.dovepress.com/article/download/97694",
-      "pdf_status": "downloaded",
+      "pdf_status": "existing",
       "pdf_path": "research_workspace\\papers_deep\\2024-11-01_Blood_Donation_Fears_and_Myths_in_Healthcare_Workers_of_the_Future.pdf",
       "pdf_pages": 7,
       "pdf_text_path": "research_workspace\\paper_text\\2024-11-01_Blood_Donation_Fears_and_Myths_in_Healthcare_Workers_of_the_Future.txt",
@@ -258,11 +315,11 @@
     "publication_date": "2025-01-20",
     "year": 2025,
     "authors": [
-      "Original Research",
-      "A. Anas",
+      "Amish Chauhan",
+      "Abu Anas",
       "Faisal Nadeem",
       "Warda Tu Nisa",
-      "J. Zahid"
+      "Jerry Zahid"
     ],
     "venue": "Insights-Journal of Health and Rehabilitation",
     "doi": "10.71000/faq39r22",
@@ -278,24 +335,37 @@
       "doi": "10.71000/faq39r22",
       "handle_valid": true,
       "crossref_valid": true,
-      "resolver_status": null,
-      "resolved_url": null,
+      "resolver_status": 200,
+      "resolved_url": "https://insightsjhr.com/index.php/home/article/view/345",
       "handle_response_code": 1,
       "crossref_title": "EXAMINING UNDERGRADUATE STUDENTS’ AWARENESS, ATTITUDES, AND ACTIONS TOWARD VOLUNTARY BLOOD DONATION",
       "crossref_container": "Insights-Journal of Health and Rehabilitation",
-      "resolver_error": "HTTPSConnectionPool(host='insightsjhr.com', port=443): Max retries exceeded with url: /index.php/home/article/view/345 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001F7BC30C0E0>, 'Connection to insightsjhr.com timed out. (connect timeout=45)'))",
-      "resolver_ok": false
+      "crossref_authors": [
+        "Amish Chauhan",
+        "Abu Anas",
+        "Faisal Nadeem",
+        "Warda Tu Nisa",
+        "Jerry Zahid"
+      ],
+      "crossref_publication_year": 2025,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 1,
+      "crossref_publication_date": "2025-01-20",
+      "resolver_ok": true
     },
     "page_fetch": {
-      "page_status_code": 202,
-      "page_final_url": "https://www.semanticscholar.org/paper/cf8052ebad27d0d5ce4a478c20f9758ee3695f5c",
+      "page_status_code": 200,
+      "page_final_url": "https://insightsjhr.com/index.php/home/article/view/345",
       "page_text_path": "research_workspace\\article_pages\\2025-01-20_EXAMINING_UNDERGRADUATE_STUDENTS_AWARENESS_ATTITUDES_AND_ACTIONS_TOWARD_VOLUNTARY_BLOOD_DONATION.txt",
-      "page_chars": 0
+      "page_chars": 7069
     },
     "pdf_fetch": {
-      "pdf_status": "no_pdf_url"
+      "pdf_status_code": 200,
+      "pdf_url": "https://insightsjhr.com/index.php/home/article/view/345/363",
+      "pdf_status": "not_pdf",
+      "content_type": "text/html; charset=utf-8"
     },
-    "evidence_status": "abstract_and_doi_checked"
+    "evidence_status": "article_page_checked"
   },
   {
     "source": "Crossref, OpenAlex, SemanticScholar",
@@ -311,7 +381,7 @@
       "Barak Waris",
       "Ayesha Mumtaz",
       "Ayesha Afzal",
-      "Amreen Bashir"
+      "Ayman Bashir"
     ],
     "venue": "Afghanistan Journal of Basic Medical Science",
     "doi": "10.62134/khatamuni.93",
@@ -329,23 +399,41 @@
       "doi": "10.62134/khatamuni.93",
       "handle_valid": true,
       "crossref_valid": true,
-      "resolver_status": 403,
+      "resolver_status": 200,
       "resolved_url": "https://ajbms.knu.edu.af/index.php/ajbms/article/view/93",
       "handle_response_code": 1,
       "crossref_title": "Perception and Practices of University Students towards Blood Donation in Lahore Pakistan",
       "crossref_container": "Afghanistan Journal of Basic Medical Science",
-      "resolver_ok": false
+      "crossref_authors": [
+        "Muhammad Shahar Yar Khursheed",
+        "Nauman Ismat Butt",
+        "Muhammad Muzamil Mushtaq",
+        "Imania Khizar",
+        "Barak Waris",
+        "Ayesha Mumtaz",
+        "Ayesha Afzal",
+        "Ayman Bashir"
+      ],
+      "crossref_publication_year": 2025,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 7,
+      "crossref_publication_date": "2025-07-15",
+      "resolver_ok": true
     },
     "page_fetch": {
-      "page_status_code": 403,
-      "page_final_url": "https://ajbms.knu.edu.af/index.php/ajbms/article/view/93"
+      "page_status_code": 200,
+      "page_final_url": "https://ajbms.knu.edu.af/index.php/ajbms/article/view/93",
+      "page_text_path": "research_workspace\\article_pages\\2025-07-15_Perception_and_Practices_of_University_Students_towards_Blood_Donation_in_Lahore_Pakistan.txt",
+      "page_chars": 9212
     },
     "pdf_fetch": {
-      "pdf_status_code": 403,
-      "pdf_url": "https://ajbms.knu.edu.af/index.php/ajbms/article/download/93/171",
-      "pdf_status": "http_error"
+      "pdf_status": "existing",
+      "pdf_path": "research_workspace\\papers_deep\\2025-07-15_Perception_and_Practices_of_University_Students_towards_Blood_Donation_in_Lahore_Pakistan.pdf",
+      "pdf_pages": 6,
+      "pdf_text_path": "research_workspace\\paper_text\\2025-07-15_Perception_and_Practices_of_University_Students_towards_Blood_Donation_in_Lahore_Pakistan.txt",
+      "pdf_text_chars": 20525
     },
-    "evidence_status": "abstract_and_doi_checked"
+    "evidence_status": "full_text_pdf_checked"
   },
   {
     "source": "Crossref, OpenAlex",
@@ -378,6 +466,16 @@
       "handle_response_code": 1,
       "crossref_title": "Knowledge, Attitudes, and Practices toward Blood Donation among University Students in Rawalpindi",
       "crossref_container": "Pakistan Journal of Humanities and Social Sciences",
+      "crossref_authors": [
+        "Afshan Sohail",
+        "Maria Yaqoob",
+        "Anam Sohail",
+        "Jamil Akhter"
+      ],
+      "crossref_publication_year": 2025,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 12,
+      "crossref_publication_date": "2025-12-25",
       "resolver_ok": true
     },
     "page_fetch": {
@@ -387,7 +485,10 @@
       "page_chars": 3593
     },
     "pdf_fetch": {
-      "pdf_status": "no_pdf_url"
+      "pdf_status_code": 200,
+      "pdf_url": "https://journals.internationalrasd.org/index.php/pjhss/article/view/2998/1965",
+      "pdf_status": "not_pdf",
+      "content_type": "text/html; charset=utf-8"
     },
     "evidence_status": "article_page_checked"
   },
@@ -398,10 +499,10 @@
     "publication_date": "2026-03-31",
     "year": 2026,
     "authors": [
-      "Khola Waheed Khan",
-      "Sadia Nadeem",
+      "Dr. Khola Khan",
+      "Dr. Sadia Nadeem",
       "Dr. Ahmed Mughal",
-      "Naima Cheema",
+      "Dr. Naima Cheema",
       "Misbah Yousaf",
       "Amina Tariq"
     ],
@@ -421,12 +522,25 @@
       "doi": "10.37939/jnah.v4i01.178",
       "handle_valid": true,
       "crossref_valid": true,
-      "resolver_status": 200,
-      "resolved_url": "https://supp.journalrmc.com/jnah/index.php/public/article/view/178",
+      "resolver_status": null,
+      "resolved_url": null,
       "handle_response_code": 1,
       "crossref_title": "KNOWLEDGE, ATTITUDE AND PRACTICE OF BLOOD DONATION AMONG MEDICAL STUDENTS",
       "crossref_container": "Journal of Nursing and Allied Health",
-      "resolver_ok": true
+      "crossref_authors": [
+        "Dr. Khola Khan",
+        "Dr. Sadia Nadeem",
+        "Dr. Ahmed Mughal",
+        "Dr. Naima Cheema",
+        "Misbah Yousaf",
+        "Amina Tariq"
+      ],
+      "crossref_publication_year": 2026,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 3,
+      "crossref_publication_date": "2026-03-31",
+      "resolver_error": "HTTPSConnectionPool(host='supp.journalrmc.com', port=443): Read timed out.",
+      "resolver_ok": false
     },
     "page_fetch": {
       "page_status_code": 200,
@@ -475,6 +589,17 @@
       "handle_response_code": 1,
       "crossref_title": "KNOWLEDGE, ATTITUDE, AND PRACTICE TOWARDS VOLUNTARY BLOOD DONATION AND ASSOCIATE FACTORS AMONG KHULNA UNIVERSITY STUDENTS",
       "crossref_container": "Khulna University Studies",
+      "crossref_authors": [
+        "Khondokar Naymul Islam",
+        "S.M. Ashikul Islam Pollob",
+        "Nilay Kumar Sarkar",
+        "Sohel Rana",
+        "Md. Salauddin Khan"
+      ],
+      "crossref_publication_year": 2022,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 10,
+      "crossref_publication_date": "2022-10-18",
       "resolver_ok": true
     },
     "page_fetch": {
@@ -488,6 +613,60 @@
       "pdf_url": "https://ku.ac.bd/journal/kustudies/article/download/495/794",
       "pdf_status": "not_pdf",
       "content_type": "text/html; charset=UTF-8"
+    },
+    "evidence_status": "abstract_and_doi_checked"
+  },
+  {
+    "source": "Crossref, SemanticScholar",
+    "query": "\"blood donation\" \"medical students\" Pakistan",
+    "title": "Future Doctor’s Perspective of Saving Lives through Blood Donation: A Cross-Sectional Study to Assess Knowledge, Attitude, and Blood Donation Practice among 2nd Year Medical Undergraduate Students",
+    "publication_date": "2023-01-19",
+    "year": 2023,
+    "authors": [
+      "Ashwini V. Ratnakar",
+      "Manasi A. Gosavi",
+      "Pratik P. Bhat",
+      "Ramesh Y. Chavan"
+    ],
+    "venue": "Journal of Marine Medical Society",
+    "doi": "10.4103/jmms.jmms_104_22",
+    "url": "https://doi.org/10.4103/jmms.jmms_104_22",
+    "pdf_url": "https://doi.org/10.4103/jmms.jmms_104_22",
+    "citation_count": 1,
+    "countries": [],
+    "abstract": "Background: The requirement of blood and its components has always been on a rise, and meeting this growing demand can only be assured through the development of newer encouragement strategies for the recruitment and retention of more healthy voluntary young donors. Medical undergraduate students with an appropriate knowledge and a positive attitude can form an important part of this pool as well as help encourage others for the same. Materials and Methods: A questionnaire was provided to all 2 nd year MBBS students who were posted to the Department of Pathology, KAHER’s J. N. Medical College, Belagavi, Karnataka, and willing to be a part of this study. Responses of the questionnaire were recorded and quantitative evaluation of the data was done using software Epi Info™ 7.2.2.6. Results: A total of 280 undergraduate MBBS students participated in the study. Knowledge: 88.2% and 86.1% of the students knew the correct donor selection criteria for minimum age and hemoglobin level, respectively. Practice: Only 21.1% of the students had donated blood before. Attitude: 96.1% favored voluntary donation. 95% were willing to donate blood in the future with 82.5% willing to encourage others to do the same. Conclusion: Medical students have a good knowledge and positive attitude toward blood donation, but the practice of the same was very poor. Hence, there is a need to educate and approach these students to create an awareness regarding the importance of blood donation as well as involve them in voluntary blood donation.",
+    "region_class": "South Asia",
+    "within_4_year_window": true,
+    "doi_verification": {
+      "doi_present": true,
+      "doi": "10.4103/jmms.jmms_104_22",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "resolver_status": 403,
+      "resolved_url": "https://journals.lww.com/10.4103/jmms.jmms_104_22",
+      "handle_response_code": 1,
+      "crossref_title": "Future Doctor’s Perspective of Saving Lives through Blood Donation: A Cross-Sectional Study to Assess Knowledge, Attitude, and Blood Donation Practice among 2nd Year Medical Undergraduate Students",
+      "crossref_container": "Journal of Marine Medical Society",
+      "crossref_authors": [
+        "Ashwini V. Ratnakar",
+        "Manasi A. Gosavi",
+        "Pratik P. Bhat",
+        "Ramesh Y. Chavan"
+      ],
+      "crossref_publication_year": 2023,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 1,
+      "crossref_publication_date": "2023-01-19",
+      "resolver_ok": false
+    },
+    "page_fetch": {
+      "page_status_code": 403,
+      "page_final_url": "https://journals.lww.com/10.4103/jmms.jmms_104_22"
+    },
+    "pdf_fetch": {
+      "pdf_status_code": 403,
+      "pdf_url": "https://doi.org/10.4103/jmms.jmms_104_22",
+      "pdf_status": "http_error"
     },
     "evidence_status": "abstract_and_doi_checked"
   },
@@ -521,67 +700,41 @@
       "doi": "10.18203/2394-6040.ijcmph20233784",
       "handle_valid": true,
       "crossref_valid": true,
-      "resolver_status": 415,
+      "resolver_status": 200,
       "resolved_url": "https://www.ijcmph.com/index.php/ijcmph/article/view/11807",
       "handle_response_code": 1,
       "crossref_title": "Barriers of blood donation practices during the pandemic- KAP study on voluntary blood donation during the COVID-19 pandemic among undergraduate students in Karnataka",
       "crossref_container": "International Journal Of Community Medicine And Public Health",
-      "resolver_ok": false
+      "crossref_authors": [
+        "Subhiksha Kumar",
+        "Shreya Thadigotla",
+        "Sripradha Lakshmisha",
+        "Shraddha C. Sullad",
+        "Shivani B.",
+        "Sobiya Taj",
+        "Stuti Dewan",
+        "Priyadarshini Chidambaram"
+      ],
+      "crossref_publication_year": 2023,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 11,
+      "crossref_publication_date": "2023-11-30",
+      "resolver_ok": true
     },
     "page_fetch": {
-      "page_status_code": 415,
-      "page_final_url": "https://www.ijcmph.com/index.php/ijcmph/article/view/11807"
+      "page_status_code": 200,
+      "page_final_url": "https://www.ijcmph.com/index.php/ijcmph/article/view/11807",
+      "page_text_path": "research_workspace\\article_pages\\2023-11-30_Barriers_of_blood_donation_practices_during_the_pandemic_KAP_study_on_voluntary_blood_donation_durin.txt",
+      "page_chars": 6923
     },
     "pdf_fetch": {
-      "pdf_status_code": 415,
-      "pdf_url": "https://www.ijcmph.com/index.php/ijcmph/article/download/11807/7192",
-      "pdf_status": "http_error"
+      "pdf_status": "existing",
+      "pdf_path": "research_workspace\\papers_deep\\2023-11-30_Barriers_of_blood_donation_practices_during_the_pandemic_KAP_study_on_voluntary_blood_donation_durin.pdf",
+      "pdf_pages": 6,
+      "pdf_text_path": "research_workspace\\paper_text\\2023-11-30_Barriers_of_blood_donation_practices_during_the_pandemic_KAP_study_on_voluntary_blood_donation_durin.txt",
+      "pdf_text_chars": 27957
     },
-    "evidence_status": "abstract_and_doi_checked"
-  },
-  {
-    "source": "Crossref, SemanticScholar",
-    "query": "\"blood donation\" \"medical students\" Pakistan",
-    "title": "Future Doctor’s Perspective of Saving Lives through Blood Donation: A Cross-Sectional Study to Assess Knowledge, Attitude, and Blood Donation Practice among 2nd Year Medical Undergraduate Students",
-    "publication_date": "2023-12-31",
-    "year": 2023,
-    "authors": [
-      "Ashwini V. Ratnakar",
-      "Manasi A. Gosavi",
-      "Pratik P. Bhat",
-      "Ramesh Y. Chavan"
-    ],
-    "venue": "Journal of Marine Medical Society",
-    "doi": "10.4103/jmms.jmms_104_22",
-    "url": "https://doi.org/10.4103/jmms.jmms_104_22",
-    "pdf_url": "https://doi.org/10.4103/jmms.jmms_104_22",
-    "citation_count": 1,
-    "countries": [],
-    "abstract": "Background: The requirement of blood and its components has always been on a rise, and meeting this growing demand can only be assured through the development of newer encouragement strategies for the recruitment and retention of more healthy voluntary young donors. Medical undergraduate students with an appropriate knowledge and a positive attitude can form an important part of this pool as well as help encourage others for the same. Materials and Methods: A questionnaire was provided to all 2 nd year MBBS students who were posted to the Department of Pathology, KAHER’s J. N. Medical College, Belagavi, Karnataka, and willing to be a part of this study. Responses of the questionnaire were recorded and quantitative evaluation of the data was done using software Epi Info™ 7.2.2.6. Results: A total of 280 undergraduate MBBS students participated in the study. Knowledge: 88.2% and 86.1% of the students knew the correct donor selection criteria for minimum age and hemoglobin level, respectively. Practice: Only 21.1% of the students had donated blood before. Attitude: 96.1% favored voluntary donation. 95% were willing to donate blood in the future with 82.5% willing to encourage others to do the same. Conclusion: Medical students have a good knowledge and positive attitude toward blood donation, but the practice of the same was very poor. Hence, there is a need to educate and approach these students to create an awareness regarding the importance of blood donation as well as involve them in voluntary blood donation.",
-    "region_class": "South Asia",
-    "within_4_year_window": true,
-    "doi_verification": {
-      "doi_present": true,
-      "doi": "10.4103/jmms.jmms_104_22",
-      "handle_valid": true,
-      "crossref_valid": true,
-      "resolver_status": 403,
-      "resolved_url": "https://journals.lww.com/10.4103/jmms.jmms_104_22",
-      "handle_response_code": 1,
-      "crossref_title": "Future Doctor’s Perspective of Saving Lives through Blood Donation: A Cross-Sectional Study to Assess Knowledge, Attitude, and Blood Donation Practice among 2nd Year Medical Undergraduate Students",
-      "crossref_container": "Journal of Marine Medical Society",
-      "resolver_ok": false
-    },
-    "page_fetch": {
-      "page_status_code": 403,
-      "page_final_url": "https://journals.lww.com/10.4103/jmms.jmms_104_22"
-    },
-    "pdf_fetch": {
-      "pdf_status_code": 403,
-      "pdf_url": "https://doi.org/10.4103/jmms.jmms_104_22",
-      "pdf_status": "http_error"
-    },
-    "evidence_status": "abstract_and_doi_checked"
+    "evidence_status": "full_text_pdf_checked"
   },
   {
     "source": "EuropePMC, OpenAlex",
@@ -608,7 +761,7 @@
       "Mohammed Amir Rais",
       "Romana Riyaz",
       "Moath Salem",
-      "Moath Ahmed Al‐Mekhlafi",
+      "Moath Ahmed Al-Mekhlafi",
       "Hassan Mumtaz",
       "Ali Osman Balkan",
       "Narjiss Aji",
@@ -630,7 +783,7 @@
       "Ishmael Yaala",
       "Adnan Alswiti",
       "Zaid Hamdan",
-      "Md. Khaled Saifullah",
+      "Khaled Saifullah",
       "Israa Al-fayyadh",
       "Zainab Khalid Abdulmutalab",
       "Reem Chebli",
@@ -644,8 +797,8 @@
       "Assia Salah",
       "Raneem El-Faouri",
       "Khlood Saleh Al-Ansi",
-      "Ahmad A. Othman",
-      "Zainab Hasan",
+      "Ahmad Othman",
+      "Zainab Ali Shaker Hasan",
       "Albaraa Muad Alshargabi",
       "Musab Bouhajra",
       "Idris Sula",
@@ -654,7 +807,7 @@
       "Meryem Ertuğrul",
       "Hassan Aboul-Ella",
       "Jarjees A. Sulaiman",
-      "Emre Herdan",
+      "Nadir Emre Herdan",
       "Soumia Haddoubenderbal",
       "Djedidi Lamis",
       "Emmanuel Boateng Agyenim",
@@ -667,18 +820,18 @@
       "Kelvin Yeboah",
       "Sarah Saleh Mohamed",
       "Sahar Elazab Ahmed",
-      "Mohammed Sulemana",
+      "Sulemana Mohammed",
       "Abubakar Nazir",
       "Abrar AbuHamdia",
       "Joyous Ocran",
-      "Manar Fathi Hasan",
+      "Manar Hasan",
       "Ikram Khabab",
       "Mohamed Mostafa Mohamed",
       "Ateeba Kamran",
       "Belmegharbi Rania",
       "Abdulrhman Alkhaled",
       "Mohammad Hasan",
-      "Mahmoud Ahmed Ebada"
+      "Mahmoud A. Ebada"
     ],
     "venue": "Scientific Reports",
     "doi": "10.1038/s41598-024-58284-4",
@@ -686,6 +839,25 @@
     "pdf_url": "https://www.nature.com/articles/s41598-024-58284-4.pdf",
     "citation_count": 25,
     "countries": [
+      "DZ",
+      "BH",
+      "EG",
+      "GH",
+      "IN",
+      "IQ",
+      "JO",
+      "LY",
+      "MA",
+      "PK",
+      "PS",
+      "SA",
+      "SD",
+      "SY",
+      "TR",
+      "YE"
+    ],
+    "abstract": "We assessed university students' knowledge, attitude, and practice toward blood donation and identified the factors that promote or hinder their willingness to donate. We employed a multicenter cross-sectional design, collecting data from August to October 2022 through self-administered questionnaires available in Arabic and English. Both online (Google Forms) and paper surveys were utilized. Data were analyzed using R Statistical Software (v4.1.3; R Core Team 2022). A total of 12,606 university students (7966 females and 4640 males) from 16 countries completed the questionnaire; of them, 28.5% had a good knowledge level regarding blood donation, and 22.7% had donated blood at least once. Students in health science colleges had significantly more awareness of blood donation (p-value < 0.001), but there were no significant differences in practice (p-value = 0.8). Barriers to donation included not being asked (37%), medical ineligibility (33%), fear of pain or infection (18%), concerns about negative health effects (18%), difficulty accessing donation centers (15%), and medical mistrust (14%). Individuals aged > 20 years had significantly higher odds of possessing a high knowledge level (adjusted odds ratio [aOR] 1.77, p < 0.001). Private and international university enrollment was associated with increased knowledge (aOR 1.19, p-value < 0.001 and aOR 1.44, p-value = 0.003), while non-health science college students had lower odds (aOR 0.36, p < 0.001). Regarding blood donation status, participants > 20 years old were more likely to donate (aOR 2.21, p < 0.001). Conversely, being female, having congenital or chronic diseases, and possessing low knowledge levels were associated with decreased odds of blood donation (all p < 0.05). University students show insufficient knowledge about blood donation, with health science students displaying higher awareness levels. Despite their positive attitudes, blood donation rates remain low across all disciplines. It is imperative to enhance education and accessibility to foster a culture of blood donation among students.",
+    "affiliation_countries": [
       "BH",
       "DZ",
       "EG",
@@ -705,7 +877,7 @@
       "TR",
       "YE"
     ],
-    "abstract": "We assessed university students' knowledge, attitude, and practice toward blood donation and identified the factors that promote or hinder their willingness to donate. We employed a multicenter cross-sectional design, collecting data from August to October 2022 through self-administered questionnaires available in Arabic and English. Both online (Google Forms) and paper surveys were utilized. Data were analyzed using R Statistical Software (v4.1.3; R Core Team 2022). A total of 12,606 university students (7966 females and 4640 males) from 16 countries completed the questionnaire; of them, 28.5% had a good knowledge level regarding blood donation, and 22.7% had donated blood at least once. Students in health science colleges had significantly more awareness of blood donation (p-value < 0.001), but there were no significant differences in practice (p-value = 0.8). Barriers to donation included not being asked (37%), medical ineligibility (33%), fear of pain or infection (18%), concerns about negative health effects (18%), difficulty accessing donation centers (15%), and medical mistrust (14%). Individuals aged > 20 years had significantly higher odds of possessing a high knowledge level (adjusted odds ratio [aOR] 1.77, p < 0.001). Private and international university enrollment was associated with increased knowledge (aOR 1.19, p-value < 0.001 and aOR 1.44, p-value = 0.003), while non-health science college students had lower odds (aOR 0.36, p < 0.001). Regarding blood donation status, participants > 20 years old were more likely to donate (aOR 2.21, p < 0.001). Conversely, being female, having congenital or chronic diseases, and possessing low knowledge levels were associated with decreased odds of blood donation (all p < 0.05). University students show insufficient knowledge about blood donation, with health science students displaying higher awareness levels. Despite their positive attitudes, blood donation rates remain low across all disciplines. It is imperative to enhance education and accessibility to foster a culture of blood donation among students.",
+    "country_metadata_note": "Study countries from the full-text Methods; affiliation countries retained separately.",
     "region_class": "International",
     "within_4_year_window": true,
     "doi_verification": {
@@ -718,18 +890,111 @@
       "handle_response_code": 1,
       "crossref_title": "Unveiling blood donation knowledge, attitude, and practices among 12,606 university students: a cross-sectional study across 16 countries",
       "crossref_container": "Scientific Reports",
+      "crossref_authors": [
+        "Nael Kamel Eltewacy",
+        "Hossam Tharwat Ali",
+        "Tarek A. Owais",
+        "Souad Alkanj",
+        "EARG Collaborators",
+        "Mohamed Elbahnasawy",
+        "Arwa Hussein Bilil Ahmed",
+        "Mareb H. Ahmed",
+        "Amna Liaquat",
+        "Ekram Hasanin",
+        "Mariam B. Moghari",
+        "Munira Dawod Alla jabo",
+        "Nidaa T. Alhumaidi",
+        "Abdelrhman Muwafaq Janem",
+        "Halmat subhi sulaiman",
+        "Mohammed Amir Rais",
+        "Romana Riyaz",
+        "Moath Salem",
+        "Moath Ahmed Al-Mekhlafi",
+        "Hassan Mumtaz",
+        "Ali Osman Balkan",
+        "Narjiss Aji",
+        "Haya Hammad",
+        "Layan Majed Daghash",
+        "Mohamed Ebrahim Abdulhusain",
+        "Justice Kwadwo Turzin",
+        "Firas Aborigiba",
+        "Maya Mohamed Ali",
+        "Afrah Humaidan Sulaiman",
+        "Abdulrahman Allahham",
+        "Abdulghani Ahmed Al-Aswadi",
+        "Maab Saifaldin Mohammed Alzain",
+        "Osama Al Horani",
+        "Yosra Hussein Abo El-Azm",
+        "Mahmoud Alballa Almahdi",
+        "Malak Ramadan Elba",
+        "Esraa Mohamed Zedan",
+        "Ishmael Yaala",
+        "Adnan Alswiti",
+        "Zaid Hamdan",
+        "Khaled Saifullah",
+        "Israa Al-fayyadh",
+        "Zainab Khalid Abdulmutalab",
+        "Reem Chebli",
+        "Hale Betül Gönül",
+        "Jaasira Ansari",
+        "Zahra Ali Mohamed",
+        "Nawal Mahboob Basha",
+        "Alina Sami Khan",
+        "Fatima Amatur Raheem",
+        "Rasha Ashraf Alwredat",
+        "Assia Salah",
+        "Raneem El-Faouri",
+        "Khlood Saleh Al-Ansi",
+        "Ahmad Othman",
+        "Zainab Ali Shaker Hasan",
+        "Albaraa Muad Alshargabi",
+        "Musab Bouhajra",
+        "Idris Sula",
+        "Nasreen ahmad faq ali",
+        "Hamza Faida",
+        "Meryem Ertuğrul",
+        "Hassan Aboul-Ella",
+        "Jarjees A. Sulaiman",
+        "Nadir Emre Herdan",
+        "Soumia Haddoubenderbal",
+        "Djedidi Lamis",
+        "Emmanuel Boateng Agyenim",
+        "Mohammed Abdul Kabir",
+        "Qassim Ali",
+        "Mostafa Barakat",
+        "Shehab Mahdi AL-Ariqi",
+        "Eman Fayez Aljazzar",
+        "Fatema Abdulwahed Hasan",
+        "Kelvin Yeboah",
+        "Sarah Saleh Mohamed",
+        "Sahar Elazab Ahmed",
+        "Sulemana Mohammed",
+        "Abubakar Nazir",
+        "Abrar AbuHamdia",
+        "Joyous Ocran",
+        "Manar Hasan",
+        "Ikram Khabab",
+        "Mohamed Mostafa Mohamed",
+        "Ateeba Kamran",
+        "Belmegharbi Rania",
+        "Abdulrhman Alkhaled",
+        "Mohammad Hasan",
+        "Mahmoud A. Ebada"
+      ],
+      "crossref_publication_year": 2024,
+      "crossref_publication_date_precision": "day",
+      "crossref_publication_month": 4,
+      "crossref_publication_date": "2024-04-08",
       "resolver_ok": true
     },
     "page_fetch": {
       "page_status_code": 200,
       "page_final_url": "https://www.nature.com/articles/s41598-024-58284-4",
       "page_text_path": "research_workspace\\article_pages\\2024-04-08_Unveiling_blood_donation_knowledge_attitude_and_practices_among_12_606_university_students_a_cross_s.txt",
-      "page_chars": 65444
+      "page_chars": 65188
     },
     "pdf_fetch": {
-      "pdf_status_code": 200,
-      "pdf_url": "https://www.nature.com/articles/s41598-024-58284-4.pdf",
-      "pdf_status": "downloaded",
+      "pdf_status": "existing",
       "pdf_path": "research_workspace\\papers_deep\\2024-04-08_Unveiling_blood_donation_knowledge_attitude_and_practices_among_12_606_university_students_a_cross_s.pdf",
       "pdf_pages": 16,
       "pdf_text_path": "research_workspace\\paper_text\\2024-04-08_Unveiling_blood_donation_knowledge_attitude_and_practices_among_12_606_university_students_a_cross_s.txt",

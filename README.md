@@ -25,7 +25,8 @@ The requirement was to add a comparison at the end of the study, compare the fin
 - South Asian studies were used only where helpful.
 - One international study was used only for wider context.
 - DOI links were checked so the references can be opened online.
-- A final Word document was created with the comparison and references added at the end.
+- Final Word documents were regenerated after a final critical review of the scientific wording.
+- The comparison wording was tightened so cross-sectional evidence is not described as causal evidence.
 
 ## Main Output To Open
 
@@ -40,11 +41,43 @@ This is the main final file. It contains:
 - References at the end.
 - Clickable DOI links in the references.
 
+## Recommended Submission Version
+
+[Open the recommended Natural Academic version](research_workspace/outputs/abstract%20research%20-%20NATURAL%20ACADEMIC.docx)
+
+This is the recommended version to use after the original manuscript's publication blockers are resolved. Its comparison section has the most complete discussion, natural academic flow, clear limitations, and careful interpretation of the evidence. It was regenerated after the final wording corrections.
+
+## Alternative Writing Styles
+
+The following files contain the same study body, tables, media, and verified comparator references. The original body is preserved. Its original reference section was normalized and then followed by the recent comparator references; the comparison section differs by writing style.
+
+[Natural academic version](research_workspace/outputs/abstract%20research%20-%20NATURAL%20ACADEMIC.docx)
+
+This version reads like a conventional academic discussion, with fuller explanation and natural sentence variation.
+
+[Concise journal version](research_workspace/outputs/abstract%20research%20-%20CONCISE%20JOURNAL.docx)
+
+This version is shorter and more direct. It is suitable when a compact journal-style discussion is preferred.
+
+[Plain scholarly version](research_workspace/outputs/abstract%20research%20-%20PLAIN%20SCHOLARLY.docx)
+
+This version uses simpler academic English and is easier to read.
+
+All versions contain the same 13 recent comparator references and clickable DOI links.
+
+The old first-draft Word file was removed so it cannot be confused with the checked final versions.
+
 ## Other Useful Files
 
 [Read the comparison section only](research_workspace/outputs/comparative_discussion.md)
 
 [See the final requirements check](research_workspace/metadata/requirements_review.md)
+
+[See the final DOCX integrity check](research_workspace/metadata/final_docx_integrity_report.md)
+
+[See the final independent critical review](research_workspace/metadata/final_critical_review.md)
+
+[See the DOI Handle and Crossref verification report](research_workspace/metadata/doi_verification_report.json)
 
 [See the study and DOI audit](research_workspace/metadata/robust_study_audit.md)
 
@@ -76,7 +109,7 @@ The final comparison used **13 recent studies**:
 - **3 South Asian studies**
 - **1 international study for wider context**
 
-All studies were published within the last 4 years.
+All studies were published within the last 4 years, using the prespecified cutoff of 12 July 2022. This is a publication-date criterion; several papers analyzed data collected earlier, and those older collection periods are disclosed in the comparison.
 
 ## DOI Links To Check Online
 
@@ -102,4 +135,19 @@ All studies were published within the last 4 years.
 - Same-region studies were preferred.
 - References are at the end.
 - DOI links are clickable and checkable online.
-- The original Word document was not edited.
+- The original Word file itself was not edited.
+- In generated files, original body paragraphs, tables, and media are preserved; the original reference section is normalized rather than copied verbatim.
+- All 13 DOI records were checked again against DOI Handle and Crossref.
+- Every DOI title matched the title of the cited paper.
+- Journal volume, issue, page, or article-number details were added where available.
+- The original Javaeed et al. reference was completed with article number `e7733` and DOI `10.7759/cureus.7733`; original references 2 and 3 were placed in the order indicated by the source citations.
+- The exact four-year cutoff used in the final audit was 12 July 2022.
+- The earliest selected paper was published on 18 October 2022.
+- All four regenerated DOCX files passed the final integrity check.
+- Each regenerated DOCX has the comparison section, final references, all 13 comparator DOI links exactly once, and the corrected Javaeed et al. DOI in the original references.
+- The final comparison text was checked to remove stale wording flagged during critical review.
+- The recommended Natural Academic document was proofread for clarity, grammar, cautious interpretation, and academic flow.
+
+## Important Before Submission
+
+The comparison and reference package passed its final review with no remaining appendix findings. The complete original manuscript is **not ready for submission**. It still contains contradictory sampling descriptions; undocumented 7-of-10 knowledge and 8-of-9 attitude scoring; an invalid interpretation of `30.12/40` as "75.3% positive"; conflicting female-donation percentages; inferential results that cannot be reproduced; exact-threshold claims derived from response ranges; unsupported original citation 4; no identified ethics-approval statement; future-tense protocol wording; placeholder-style figure captions; and language problems in the original discussion and conclusion. Obtain the participant-level dataset, scoring key, SPSS output, and ethics details, then reconcile the source manuscript before journal or institutional submission. See the [final critical review](research_workspace/metadata/final_critical_review.md).

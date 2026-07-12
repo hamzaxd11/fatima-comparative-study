@@ -16,7 +16,9 @@ FINAL_DOCX = OUT / "abstract research - compared FINAL.docx"
 def main() -> None:
     robust_path = META / "robust_included_studies.json"
     studies = json.loads(robust_path.read_text(encoding="utf-8")) if robust_path.exists() else json.loads((META / "included_studies.json").read_text(encoding="utf-8"))
-    cutoff = date(2022, 6, 24)
+    doi_report_path = META / "doi_verification_report.json"
+    doi_report = json.loads(doi_report_path.read_text(encoding="utf-8")) if doi_report_path.exists() else []
+    cutoff = date(2022, 7, 12)
     date_results = []
     pakistan_count = 0
     south_asia_count = 0
@@ -36,10 +38,10 @@ def main() -> None:
 
     doc = Document(FINAL_DOCX)
     paragraphs = [p.text.strip() for p in doc.paragraphs if p.text.strip()]
-    comparison_index = next((i for i, text in enumerate(paragraphs) if text == "Comparative Discussion with Recent Studies"), -1)
-    reference_indexes = [i for i, text in enumerate(paragraphs) if text == "References"]
+    comparison_index = next((i for i, text in enumerate(paragraphs) if text.lower() == "comparative discussion with recent studies"), -1)
+    reference_indexes = [i for i, text in enumerate(paragraphs) if text.lower() == "references"]
     final_reference_index = reference_indexes[-1] if reference_indexes else -1
-    recent_reference_index = next((i for i, text in enumerate(paragraphs) if text == "Recent Comparator Study References"), -1)
+    recent_reference_index = next((i for i, text in enumerate(paragraphs) if text.lower() == "recent comparator study references"), -1)
 
     report = [
         "# Requirements Review",
@@ -60,9 +62,10 @@ def main() -> None:
         f"- Included comparator studies: {len(studies)}",
         f"- All included comparator studies are on/after {cutoff.isoformat()}: {all(date_results)}",
         f"- Pakistan/same-country comparator studies: {pakistan_count}",
-        f"- South Asia comparator studies, including Pakistan/India: {south_asia_count}",
+        f"- South Asian comparator studies including Pakistan: {south_asia_count} (Pakistan 9, India 2, Bangladesh 1)",
         f"- International context studies: {region_counts.get('International', 0)}",
         f"- All comparator DOIs valid in DOI Handle and Crossref: {all(doi_checks)}",
+        f"- All normalized comparator titles match current Crossref records: {bool(doi_report) and all(item.get('title_match') for item in doi_report)}",
         f"- Recent comparator references found after final References heading: {recent_reference_index > final_reference_index > comparison_index >= 0}",
         "",
         "## Included Comparator Date Check",

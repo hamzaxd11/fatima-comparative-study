@@ -1,0 +1,754 @@
+KAP Study 
+ 
+Vol 15 (1) May 2024-Oct 2024 
+J Muhammad Med Coll   
+74 
+Open Access  
+Blood donation awareness and implementation among Undergraduate 
+Medical students of Sindh, Pakistan.  
+ 
+ Kanwal Abbas Bhatti1, Dilshad Fatima2, Hassamullah Shaikh3, Fahmida Gul4*,Nayab Qazi5,  
+Barkha Goswami6. 
+Introduction:  
+Blood transfusion is the centre piece of therapy for many 
+serious and common diseases. Blood is the most common 
+tissue donated in the medical field and an accredited ele-
+ment in many lifesaving and rescue situations. Donated 
+blood can save definite numbers of lives in diverse ways 
+when separated into its various constituent’s i.e., red blood 
+cells, plasma, thrombocytes. The demand for blood is ris-
+ing each day as a result of the growing population and ad-
+vancements in medical science.1 The need for blood trans-
+fusion may be due to sudden loss of blood in an accident 
+or due to disease and surgery.2,3 People still die in most 
+developing countries, including Ethiopia, because of insuffi-
+cient blood and its products.4–6 It is estimated that around 
+234 million significant surgical procedures necessitating 
+blood transfusions are conducted globally each year.7 
+About 1,830 blood donation centres are running in Paki-
+stan, with the majority of them owned and operated by the 
+private sector or non-government organizations (85%).  
+In Pakistan blood donation mainly depends upon friends, 
+relatives, and paid donors. Young people, especially medi-
+cal students, form a core group to recruit and retain volun-
+tary donors to ensure safe and sustainable blood transfu-
+sions.8,9 
+In Asia, blood donation practices were found to be preva-
+lent in 10 to 35.69% of populations.10–13 About 89.8% of the 
+female participants in a study conducted in Faisalabad had 
+never donated blood, with only 0.4% of them being regular 
+donors.14 Certain patients require regular blood transfusion 
+such as patients with thalassemia, sickle cell anaemia, 
+bleeding disorders, and patients who undergo major and 
+prolong surgeries. Several types of research have been 
+published in many cities of Pakistan and other countries as 
+well on this topic but still; there is a lack of such study in 
+LUMHS Jamshoro among undergraduate students. 
+The study aims to assess the knowledge and practice of 
+blood donation among undergraduate medical students of 
+LUMHS Jamshoro. This study is intended to assess the 
+barriers, for addressing the issue and enhancing aware-
+ness accordingly for pros and cons of blood donation.  
+Methodology: 
+This descriptive study was conducted at Liaquat University 
+of Medical and Health Sciences Jamshoro Pakistan from 
+September 2021 to December 2021 after ethical approval 
+from the institutional research and ethics committee of Lia-
+quat University of Medical and Health Sciences. It includes 
+undergraduate medical students who never donated blood 
+before, with age group between 18 to 26 years from all dis-
+ciplines that consist of Bachelor of Medicine and Bachelor 
+of Surgery (MBBS), Bachelor of Dental Surgery (BDS), 
+Doctor of Physiotherapy (DPT), Doctor of Pharmacy (D-
+pharm), Biomedical Engineering and others.  Using the 
+proportion of prevalence of knowledge of blood donation 
+from previous study 42%,15  margin of error 5% with 95% 
+confidence interval, we have calculated the sample size of 
+374  using formula n = N*X / (X + N – 1), where, X = Zα/22 
+¬*p*(1-p) / MOE2, and Zα/2 is the critical value of the nor-
+mal distribution at α/2 (as for a confidence level of 95%, α 
+is 0.05 and the critical value is 1.96), n is the sample size, 
+MOE is the margin of error, p is the sample proportion, and 
+N is the population size. Sample size achieved by enrolling 
+students through convenience sampling technique.  
+Data was collected using a validated structured question-
+naire that consisted of four sections. Section one for de-
+mographics of participants; age, gender, batch and disci-
+pline of study. Sections two, three, and four were designed 
+to evaluate the knowledge, practice, and barriers, and moti-
+ABSTRACT: 
+Objective: To determine the knowledge and practice of blood donation among undergraduate students. 
+Methodology: This descriptive study was conducted at the Liaquat University of Medical and Health Sciences, Jamshoro 
+Pakistan from September 2021 to December 2021. A convenient sampling technique was applied for collection of sam-
+ple comprised of undergraduate medical students of all disciplines and batches. All the participants were interviewed by 
+using a validated questionnaire. The analysis was carried out with SPSS 22.0. 
+Results: Out of 374 respondents, 324 (86.6%) complied with the inclusion criteria. All 324 (86.6%) were non-blood do-
+nors; although majority is familiar with necessity of blood donation for the community.  Among total population115 
+(35.5%) had no specific reason as their primary barrier towards blood donation, followed by 96 (29.6%) health-related 
+issues. However, the most common motivation for 156 (48.1%) was approved certifications. 
+Conclusion: Medical students were revealed to have an excellent primary understanding of blood donation. It is neces-
+sary to organize blood donation camps on university campuses and increase help calls. 
+ 
+Keywords: Blood donation; KAP Study; Knowledge; Practice; Undergraduate students.  
+1.  Associate Professor, Liaquat University of Medical & Health 
+Sciences. Jamshoro.  
+2.  MSc, Student; Liaquat University of Medical & Health       
+Sciences. Jamshoro. 
+3.  House Officer, Liaquat University of Medical & Health      
+Sciences. Jamshoro.  
+4.   Senior Lecturer, Liaquat University of Medical & Health 
+Sciences, Jamshoro. 
+5. Senior Lecturer, Liaquat University of Medical and Health 
+Sciences Jamshoro. 
+6. Internee, Liaquat University of Medical & Health Sciences 
+Jamshoro.  
+*=corresponding author :   
+ 
+ 
+ 
+Email:  fahmida.gul@lumhs.edu.pk 
+
+KAP Study 
+ 
+Vol 15 (1) May 2024-Oct 2024 
+J Muhammad Med Coll   
+75 
+Open Access  
+vating factors towards blood donation of participants re-
+spectively. Questionnaires were distributed via a link after 
+obtaining informed consent. We excluded participants who 
+had donated blood and in the age group other than 18 to 
+26 years. Data were analysed using SPSS 22.0 version.  
+Results: 
+All 374 participants respond the questionnaire, and the re-
+sponse rate was 100%, which was one of the strengths of 
+this survey. Among 374 participants, 325 (86.9%) were non
+-donors, 44 (11.8%) donors, and 5 (1.3%) chose the 
+"maybe" option when asked about their blood donation his-
+tory. One of them (0.3%) was beyond the age range of our 
+inclusion criteria. Therefore, data of 324 (86.6%) partici-
+pants was studied. 
+Table No 1: Knowledge regarding blood donation. 
+Out of 324, 246 (75.9%) were females and 78 (24.1%) 
+were males. Most of the students were in the age group 20 
+years (n=79, 24.4%) followed by 19 years (n=76, 20.7%). 
+61 (18.8%) students were in the age of 21 years. About 48 
+(14.8%) were 22 years old and 30 (9.3%) were 23 years 
+old. Moreover, 29 (8.9%), 6 (1.9%), 3 (0.9%), and 1 (0.3%) 
+were 18 years old, 25 years old, 24 years old, and 26 years 
+old respectively.  
+The majority of participants 316 (97.5%) have satisfactory 
+knowledge about common blood groups. Approximately 
+116 individuals, representing 35.8%, accurately understood 
+the risk of infection associated with blood donation, while 
+173 individuals, or 53.4%, were aware of the frequency 
+with which one can donate blood. In addition, most of them 
+293 (90.4%) knew correctly regarding the eligibility of blood 
+donors and 169 (52.2%) of participants knew the volume of 
+blood collected during one donation. 1. Additionally, 312 
+individuals (96.3%) and 299 individuals (92.3%) recognized 
+the necessity of blood during emergencies and were know-
+ing well about blood storage, respectively. Furthermore, 
+237 individuals (73.2%) demonstrated a clear understand-
+ing of the age restrictions associated with blood donation, 
+while 234 individuals (72.2%) acknowledged that individu-
+als of any blood type are eligible to donate. Conversely, a 
+majority of 170 individuals (52.5%) were uncertain about 
+whether the Pakistani government provides incentives for 
+regular blood donors. Furthermore, 236 individuals (72.8%) 
+noted that their parents also support their participation in 
+blood donation. Table 1 presents the questions regarding 
+knowledge and practices related to blood donation, while 
+Likert-scale responses are detailed in table 2. 
+ 
+Table No 2: Responses to Likert-scale type questions 
+about knowledge and practice of blood donation (n=324). 
+Furthermore, 312 (96.3%) and 299 (92.3%) realize the re-
+quirement of blood in emergencies and were aware of 
+blood storage respectively. Besides, 237(73.2%) were well 
+aware of the age limitation of blood donation and 234 
+(72.2%) of them determine that people with any blood 
+group can donate blood. In contrast, most 170 (52.5%) of 
+them do not know whether the Pakistani government offers 
+for those who donate blood regularly. Moreover, 236 
+(72.8%) identified that their parents also acknowledge 
+Knowledge 
+of blood 
+groups 
+Knowledge 
+of Fre-
+quency 
+of blood 
+donation 
+Knowledge 
+of Blood 
+donation 
+eligibility 
+Knowledge 
+of blood 
+volume/ 
+donation 
+Knowledge 
+of Pakistani 
+Government 
+Offers 
+Yes 316
+(97.5%) 
+Weekly 5 
+(1.5%) 
+All Men 
+4(1.2%) 
+150-
+200ml. 51
+(15.7%) 
+Yes 40
+(12.3%) 
+No. 
+4(1.2%) 
+Month-
+ly37 
+(11.4%) 
+All Wom-
+en 
+1(0.3%) 
+400-
+450ml. 
+169
+(52.2%) 
+No 114
+(35.2%) 
+May be 4
+(1.2%) 
+Once /3 
+months 
+173
+(53.4%) 
+Young 
+ 
+26(8%) 
+700-
+750ml. 4
+(1.2%) 
+No idea 
+170
+(52.5%) 
+  
+Once/6 
+months 
+60
+(18.5%) 
+Old 
+0(0%) 
+1000ml. 
+8(2.5%) 
+  
+  
+Yearly 
+ 
+14(4.3%) 
+healthy 
+adult 
+293
+(90.4%) 
+No idea. 
+92
+(28.4%) 
+  
+  
+No idea 
+35
+(10.8%) 
+diseased 
+ 0(0%) 
+  
+  
+Question 
+Strong-
+ly Disa-
+gree 
+Disa-
+gree 
+Neu-
+tral 
+Agree
+ 
+ 
+Stron
+gly 
+Agree 
+Can a donor 
+be infected by 
+donating 
+blood? 
+46 
+(14.2%
+) 
+  
+41 
+(43.5%) 
+21 
+(6.5%
+) 
+83 
+(25.6%) 
+33 
+(10.2
+%) 
+  
+Is blood re-
+quired in 
+emergencies? 
+1 
+(0.3%) 
+2 
+(0.6%) 
+9 
+(2.8%
+) 
+95 
+(29.3%) 
+217 
+(67%) 
+  
+Can blood be 
+stored? 
+  
+2 
+(0.6%) 
+10 
+(3.1%) 
+13
+(4%) 
+176 
+(54.3%) 
+123 
+(38%) 
+  
+Is there any 
+age limitation 
+on blood do-
+nation? 
+4 
+(1.2%) 
+41 
+(12.7%) 
+42 
+(13%) 
+173 
+(53.4%) 
+64 
+(19.8
+%) 
+Can people 
+with any blood 
+group donate 
+blood? 
+23 
+(7.1%) 
+54 
+(17.6%) 
+13 
+(4%) 
+120 
+(37%) 
+114 
+(35.2
+%) 
+What is your 
+parents view 
+regarding 
+blood dona-
+tion? 
+10 
+(3.1%) 
+26 
+(8%) 
+52 
+(16%) 
+179 
+(55.2%) 
+57 
+(17.6
+%) 
+  
+Do you feel 
+that blood 
+donation is 
+important for 
+community? 
+0 
+(0%) 
+0 
+(0%) 
+4 
+(1.2%
+) 
+139 
+(42.9%) 
+181 
+(55.9
+%) 
+  
+Will you do-
+nate blood 
+when a rela-
+tive patient 
+needs it? 
+4 
+(1.2%) 
+15 
+(4.6%) 
+22 
+(6.8%
+) 
+173 
+(53.4%) 
+110 
+(34%) 
+  
+Would you 
+participate 
+and donate 
+blood? 
+  
+5 
+(1.5%) 
+26 
+(8%) 
+52 
+(16%) 
+160 
+(49.4%) 
+81 
+(25%) 
+  
+
+KAP Study 
+ 
+Vol 15 (1) May 2024-Oct 2024 
+J Muhammad Med Coll   
+76 
+Open Access  
+them for blood donation Table1.Questions for knowledge 
+and practice of blood donation while Likert-scale responses 
+are shown in Table 2. 
+All participants 324 (100%) were non-donors, but 181 
+(55.9%) believe that blood donation is important to the 
+community. In addition, most of them 242 (74.7%) have 
+seen news articles and public media about blood dona-
+tions. However, most 168 (51.9%) of the participants gave 
+a neutral assessment of the blood bank/hospital process, 
+127 (39.2%) were satisfied and 27 (8.3%) were dissatis-
+fied. Of these, 300 (92.6%) did not receive blood before 
+and 24 (7.5%) did receive blood. Despite being non-
+donors, 320 (98.9%) reported that blood donation was im-
+portant to the community, and 283 (87.4%) wanted to do-
+nate when their relative patient needed it. 
+In response to the inquiry regarding the most significant 
+barrier to blood donation, a majority of students, totaling 
+115 (35.5%), indicated that they had "no specific reason" 
+for not donating. Meanwhile, 96 students (29.6%) ex-
+pressed concerns that donating blood could potentially 
+lead to health issues for the donor.  
+When questioned about the most effective measure to en-
+hance motivation for blood donation, 156 students (48.1%) 
+suggested that receiving an official certificate upon comple-
+tion of the donation could serve as a strong incentive. 
+Discussion: 
+The core knowledge of blood donation is crucial in the field 
+of medicine because it will ensure that in cases of emer-
+gency, we can make quick arrangements for patients.  
+This study determined that most of the participants had 
+adequate knowledge about blood donation and the majority 
+of participants 316 (97.5%) had adequate basic knowledge 
+of common blood types. This is because medical students 
+have learned the basics of blood from an intermediate lev-
+el, and blood units are an integral part of our undergradu-
+ate curriculum. Our observation is consistent with a previ-
+ous study done in India showing good overall knowledge 
+about blood donation (74.4%).16 This finding is also in line 
+with a study of Saudi adults (71%) in Riyadh.17 In contrast 
+another study from university students in Saudi Arabia re-
+ported that respondents' knowledge was incomplete.18 Our 
+study also showed that the majority of participants 169 
+(52.2%) had a good knowledge of the amount of blood col-
+lected in a single donation. This result is similar to the re-
+sults of another study of medical students of India who 
+demonstrated adequate knowledge of the amount of blood 
+obtained in a single donation.9 The current study partici-
+pants had a good understanding of blood donor eligibility 
+and age limits, and it appears that a previous study in India 
+determined that participants were well aware of the eligibil-
+ity criteria of a blood donor.16-18 In contrast, research con-
+ducted in Nepal revealed that the majority of medical stu-
+dents lack sufficient understanding of the criteria necessary 
+for blood donation eligibility.19 These contrasting results 
+can be attributed to the fact that the blood module is a fun-
+damental component of our university's curriculum, ena-
+bling students to acquire a solid understanding of the prin-
+ciples of blood donation.  
+Our investigation indicates that the primary means of in-
+creasing awareness regarding blood donation among par-
+ticipants was through mass media, awareness seminars, 
+and news articles. This conclusion is supported by the 
+presence of various student-led societies and organiza-
+tions at the university that frequently conduct awareness 
+seminars. In a similar vein, a study conducted in India re-
+vealed that a considerable proportion of respondents be-
+came aware of blood donation through mass media.10 Fur-
+thermore, another study corroborated these findings.20  
+The current research indicates that the majority of respond-
+ents' parents recognize their involvement in blood dona-
+tion. This recognition stems from initiatives led by student 
+and medical organizations, which conduct numerous blood 
+donation camps and awareness seminars at affiliated hos-
+pitals and throughout the city, emphasizing the significance 
+and necessity of blood donation to parents. In contrast, 
+other studies have identified parental disapproval and ap-
+prehension as significant obstacles to blood donation.11     
+Although the participants in our study were not blood do-
+nors, a considerable portion expressed the belief that blood 
+donation holds significant importance for the community. 
+This perception can largely be attributed to the frequent 
+awareness seminars conducted for students and the blood 
+donation camps organized by young physicians in associ-
+ated hospitals. Similar findings were reported in another 
+study.20  
+Another promising finding of current study is that if a uni-
+versity hosts a blood donation camp on campus, most par-
+ticipants will be happy to donate blood. The rationale for 
+this finding might be a fact that university operations en-
+sure proper student safety and hygiene measures, making 
+students more comfortable and convenient on campus for 
+blood donation. This is consistent with a published study 
+that yielded similar results, with a significant number of re-
+spondents express desire for blood donations when a 
+blood donation camp organize on campus.18 
+We observed that a substantial number of participants ex-
+press willingness to donate blood when a relative patient 
+needed it. This willingness may be attributed to direct ac-
+cess and approach to patients who need blood in an emer-
+gency and also to those who consider it necessary part of 
+their treatment protocol. The same finding was observed in 
+an another study.10 Another published study also reported 
+significant willingness.11 Studies conducted in the USA also 
+revealed noticeable willingness towards blood donation in 
+times of need.21 
+During current study, most 168 (51.9%) of the participants 
+reported neutral opinion about the blood bank/hospital pro-
+cedures. A study from Nepal stated that 14.58% of non-
+donor participants were concerned about sanitation and 
+contracting infectious diseases.19 Other studies have also 
+shown that the risk of infection is the main reason why non-
+donors hesitate to donate blood.22 
+As medical students and routine clinical exposures, they 
+have become aware of the health risks posed by blood do-
+nations. We can overcome this difference by properly ex-
+plaining the procedure and ensuring that proper hygiene 
+and safety measures are in place while donating blood. 
+Our research indicates that the primary obstacle to blood 
+donation was the absence of a specific reason. This con-
+trasts with other studies where only a minor percentage of 
+participants cited a lack of specific reasons as a barrier to 
+blood donation. Approximately 29.6% of respondents iden-
+tified health-related issues as obstacles. Notably, these 
+results align with a study conducted among Indian health 
+science students, which revealed that most participants 
+perceived themselves as medically unfit to donate blood.15     
+
+KAP Study 
+ 
+Vol 15 (1) May 2024-Oct 2024 
+J Muhammad Med Coll   
+77 
+Open Access  
+Additionally, 84 individuals, representing 25.9%, stated that 
+they were not approached to make a blood donation. An-
+other study supports the same results.18 In contrast to other 
+studies in which no one asked me to donate was the minor 
+reason for not donating blood,15 We need to take the initia-
+tives to spread words among willing students to ask them 
+to come forward for donating blood. 
+One distinctive finding of current study that the major moti-
+vating factors towards blood donation may be an official 
+approved certificate. This finding is line with published re-
+search.20 Contrary to our research findings, other studies 
+identified the primary motivation for blood donation as the 
+absence of a specific reason.19 
+Conclusion: 
+Blood donation is a noble act that can save lives. Medical 
+students are potential donors and can significantly contrib-
+ute to maintaining an adequate blood supply. It is essential 
+to organize blood donation drives on university campuses 
+regularly, blood donor will serve as a motivational factor for 
+other students.    
+References: 
+1. Melku M, Asrie F, Shiferaw E, Woldu B, Yihunew Y, 
+Asmelash D, Enawgaw B. Knowledge, Attitude and 
+Practice Regarding Blood Donation among Graduating 
+Undergraduate Health Science Students at the Univer-
+sity of Gondar, Northwest Ethiopia. Ethiop J Health Sci. 
+2018 Sep;28(5):571-582. doi: 10.4314/ejhs.v28i5.8. 
+PMID:30607072; PMCID: PMC6308782. 
+2. Urgesa K, Hassen N, Seyoum A. Knowledge, attitude, 
+and practice regarding voluntary blood donation among 
+adult residents of Harar town, Eastern Ethiopia: a com-
+munity-based study. J Blood Med. 2017 Feb 15;8:13-
+20. doi: 10.2147/JBM.S121460 ; PMCID: PMC5317315 
+3. Mulatu K, Hailu T, Yegezu A, Tena B. Assessment of 
+knowledge, attitude and practice on blood donation in 
+Aman 
+sub-city 
+residents, 
+southwest, 
+Ethiopia, 
+2015. Health Sci J. 2017;11:485. doi: 10.21767/1791-
+809X.1000485 
+4. Arage G, Ibrahim S, Adimasu E. Blood donation prac-
+tice and its associated factors among health profes-
+sionals of University of Gondar Hospital, Northwest 
+Ethiopia: a cross sectional study. BMC Res Notes. 
+2017 Jul 19;10(1):294. doi: 10.1186/s13104-017-2618-
+5.mPMID: 28724447; PMCID: PMC5518141 
+5. Mirutse, G. Intention to donate blood among the eligi-
+ble population in Mekelle city, Northern Ethiopia: Using 
+the theory of planned behavior. American Journal of 
+Health Research,2014; 2 (2) 158-163. doi: 10.11648/
+j.ajhr.20140204.19. 
+6. Tadesse, W., Ayalew, Y., Yisma, E., Liben, M.L. 
+& Wudu, M. Knowledge, attitude, practice and associ-
+ated factors towards voluntary blood donation among 
+regular health science students of samara university, 
+Ethiopia. Health Science Journal, 2018; 12 (1). doi: 
+10.21767/1791-809X.1000542. 
+7. Weiser TG, Regenbogen SE, Thompson KD, Haynes 
+AB, Lipsitz SR, Berry WR, Gawande AA. An estimation 
+of the global volume of surgery: a modelling strategy 
+based on available data. Lancet. 2008 Jul 12;372
+(9633):139-144. doi: 10.1016/S0140-6736(08)60878-8. 
+Epub 2008 Jun 24. PMID:18582931  . 
+8. Dereje Bayissa Demissie, A.N. Knowledge, attitude 
+and practice on voluntary blood donation and associat-
+ed factors among ambo university regular students, 
+ambo town, Ethiopia. Journal of Community Medi-
+cine 
+and 
+Health 
+Education.2014; 
+04 
+(5). 
+doi:  
+10.4172/2161-0711.1000315 
+9. Singh P, Gupta RK, Shora TN, Langer B, Kumari R, 
+Gupta R. Gender based knowledge, attitude and prac-
+tice study about blood donation among medical stu-
+dents in a sub-Himalayan state. Int J Res Med Sci 
+[Internet]. 2017 Apr. 26 ;5(5):1882-7.  https://
+doi.org/10.18203/2320-6012.ijrms20171811. 
+10.  Chopra D, Jauhari N. Knowledge Attitude & Practices 
+towards Voluntary Blood Donation among Medical Stu-
+dents in Barabanki. Indian J Community Health. 2015 
+Sep. 
+30; 
+27(3):386-90. 
+Available 
+from: 
+https://
+www.iapsmupuk.org/journal/index.php/IJCH/article/
+view/590. 
+11.  Ahmad Nadeem Aslami, Abraham Jobby, Sony Si-
+mon, Nahla Nazarudeen, Pranav Raj, Mohammed 
+Ramees, Nikhila Harigopal, Nishani N. “Assessment of 
+Knowledge, Attitude and Practice (KAP) of Blood Do-
+nation among MBBS Students of a Medical College in 
+Kollam, Kerala”. Journal of Evolution of Medical and 
+Dental Sciences April 2015; 4 (35), 6086-6095, doi: 
+10.14260/jemds/2015/887. 
+12.  Ariffin, S.M., Rafi, N, Aung, K.T. Knowledge, attitude 
+and practice of nursing and computer science students 
+on blood donation. A Comparison study. IOSR 
+J. Nurs. Health Sci. 2017; Vol. 6 (5), pp. 73–77 http://
+irep.iium.edu.my/id/eprint/58612  
+13.  Amatya M. Study on knowledge, attitude and practice 
+of blood  donation among students of different colleges 
+of Kathmandu, Nepal. Int J Pharm Biol Arch 2013; 4: 
+424–428. 
+14.  Tariq S, Tariq S, Jawed S, Tariq S. Knowledge and 
+attitude of blood donation among female medical stu-
+dents in Faisalabad. J Pak Med Assoc. 2018 Jan;68
+(1):65–70. 
+15.  Sabu, K., Remya, A., Binu, V.S. & Vivek, R. 
+Knowledge, attitude and practice on blood donation 
+among health science students in a University Cam-
+pus, South India. Online Journal of Health and Allied 
+Sciences. July 2011; 10(2):1-3 
+16.  Chauhan R, Kumar R, Thakur S. A study to assess the 
+knowledge, attitude, and practices about blood dona-
+tion among medical students of a medical college in 
+North India. J Family Med Prim Care. 2018 Jul-Aug;7
+(4):693-697. 
+doi: 
+10.4103/jfmpc.jfmpc_54_17,               
+10.4103/jfmpc.jfmpc_54_17. PMID: 30234039; PMCID: 
+PMC6132011 
+17. A l m u t a i r i ,  
+S . H . ,  
+A l m a l a q ,  
+A . A . 
+& Albalawi, Y.M. Assessment of knowledge, attitude 
+and 
+practice 
+(KAP) 
+of 
+Saudi 
+adult 
+toward 
+blood donation in Riyadh city. Egypt. J. Hosp. Med. 
+2018 Jan, 70 (3), pp. 507–510. 
+18.  Baig M, Habib H, H Haji A, T Alsharief F, M Noor A, G 
+Makki R. Knowledge, Misconceptions and Motivations 
+Towards Blood Donation Among University Students in 
+KSA. Pak J Med Sci. 2013 Nov;29(6):1295-9. doi: 
+
+KAP Study 
+ 
+Vol 15 (1) May 2024-Oct 2024 
+J Muhammad Med Coll   
+78 
+Open Access  
+10.12669/pjms.296.4137. PMID: 24550940; PMCID: 
+PMC3905364. 
+19.  Dawadi P, Khadka S, Khanal MC, Thapa RK. Blood 
+Donation Practice among Undergraduate Students in a 
+Tertiary Care Hospital: A Descriptive Cross-sectional 
+Study. JNMA J Nepal Med Assoc. 2020 Dec 31;58
+(232):998-1004. 
+doi: 
+10.31729/jnma.5288            
+10.31729/jnma.5288. 
+PMID: 
+34506388; 
+PMCID: 
+PMC8028513 
+20.  Alsalmi MA, Almalki HM, Alghamdi AA, Aljasir BA. 
+Knowledge, attitude and practice of blood donation 
+among health professions students in Saudi Arabia; A 
+cross-sectional study. J Family Med Prim Care. 2019 
+Jul;8(7):2322-2327. doi: 10.4103/jfmpc.jfmpc_415_19             
+10.4103/jfmpc.jfmpc_415_19. 
+PMID:31463250; 
+PMCID: PMC6691417. 
+21.  Khatun R, Otaibi BW, Ssentongo A, Hazelton JP, 
+Cooper A. Medical Student Attitudes Toward Blood 
+Donation in Times of Increased Need. Am Surg. 2022 
+S e p ; 8 8 ( 9 ) : 2 3 3 8 - 2 3 4 4 .  
+d o i : 
+10.1177/00031348211011083. Epub 2021 Apr 20. 
+PMID: 33877939. 
+22. M'baya B, Jumbe V, Samuel V, M'bwana R, Mangani 
+C. Seroprevalence and trends in transfusion transmis-
+sible infections among voluntary non-remunerated 
+blood donors at the Malawi Blood Transfusion Service-
+a time trend study. Malawi Med J. 2019 Jun;31(2):118-
+125. doi: 10.4314/mmj.v31i2.3. PMID: 31452844; 
+PMCID: PMC6698631. 

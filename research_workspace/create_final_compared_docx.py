@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 import re
+import argparse
 
 from docx import Document
 from docx.enum.text import WD_BREAK
@@ -16,8 +17,8 @@ OUT = ROOT / "research_workspace" / "outputs" / "abstract research - compared FI
 
 ORIGINAL_REFERENCES = [
     "World Health Organization. Global status report on blood safety and availability 2021. World Health Organization; 2022 Jun 30.",
+    "Javaeed A, Kousar R, Farooq A, Hina S, Ghauri SK, Tabbasum T. Knowledge, attitude, and practice of blood donation among undergraduate medical students in Azad Kashmir. Cureus. 2020;12(4):e7733. https://doi.org/10.7759/cureus.7733",
     "The Nation. WHO and Pakistan call for 5M voluntary blood donations each year to save lives. Published June 14, 2025. Available at: https://www.nation.com.pk/14-Jun-2025/who-and-pakistan-call-for-5m-voluntary-blood-donations-each-year-to-save-lives",
-    "Javaeed A, Kousar R, Farooq A, Hina S, Ghauri SK, Tabbasum T. Knowledge, attitude, and practice of blood donation among undergraduate medical students in Azad Kashmir. Cureus. 2020;12(4).",
     "World Health Organization. Blood Donor Selection: Guidelines on Assessing Donor Suitability for Blood Donation. Geneva: World Health Organization; 2012. PMID: 23700651.",
 ]
 
@@ -157,26 +158,35 @@ def get_recent_references(markdown: str) -> list[str]:
     return refs
 
 
-def add_final_references(doc: Document, markdown: str) -> None:
+def add_final_references(doc: Document, markdown: str, fallback_markdown: str = "") -> None:
     doc.add_heading("References", level=1)
     doc.add_heading("Original Source References", level=2)
     for reference in ORIGINAL_REFERENCES:
         add_paragraph_with_links(doc, reference)
     doc.add_heading("Recent Comparator Study References", level=2)
-    for reference in get_recent_references(markdown):
+    references = get_recent_references(markdown) or get_recent_references(fallback_markdown)
+    for reference in references:
         add_paragraph_with_links(doc, reference)
 
 
 def main() -> None:
-    markdown = COMPARISON.read_text(encoding="utf-8")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--comparison", type=Path, default=COMPARISON)
+    parser.add_argument("--output", type=Path, default=OUT)
+    args = parser.parse_args()
+
+    comparison_path = args.comparison if args.comparison.is_absolute() else ROOT / args.comparison
+    output_path = args.output if args.output.is_absolute() else ROOT / args.output
+    markdown = comparison_path.read_text(encoding="utf-8")
+    fallback_markdown = COMPARISON.read_text(encoding="utf-8")
     doc = Document(SOURCE)
     remove_original_reference_section(doc)
     paragraph = doc.add_paragraph()
     paragraph.add_run().add_break(WD_BREAK.PAGE)
     add_markdown_without_references(doc, markdown)
-    add_final_references(doc, markdown)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    doc.save(OUT)
+    add_final_references(doc, markdown, fallback_markdown)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    doc.save(output_path)
 
 
 if __name__ == "__main__":
