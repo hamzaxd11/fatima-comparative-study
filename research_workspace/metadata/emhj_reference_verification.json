@@ -1,0 +1,292 @@
+{
+  "doi_references": [
+    {
+      "doi": "10.7759/cureus.7733",
+      "expected_title": "Knowledge, Attitude, and Practice of Blood Donation Among Undergraduate Medical Students in Azad Kashmir",
+      "crossref_title": "Knowledge, Attitude, and Practice of Blood Donation Among Undergraduate Medical Students in Azad Kashmir",
+      "manuscript_reference": "2. Javaeed A, Kousar R, Farooq A, Hina S, Ghauri SK, Tabbasum T. Knowledge, attitude, and practice of blood donation among undergraduate medical students in Azad Kashmir. Cureus. 2020;12(4):e7733. https://doi.org/10.7759/cureus.7733.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.51127/jamdc5i4oa06",
+      "expected_title": "Knowledge, Attitude and Practices Regarding Blood Donation Among Medical Students of a Private Medical College, Lahore",
+      "crossref_title": "KNOWLEDGE,  ATTITUDE  AND  PRACTICES  REGARDING  BLOOD DONATION  AMONG  MEDICAL  STUDENTS  OF  A  PRIVATE MEDICAL COLLEGE, LAHORE",
+      "manuscript_reference": "3. Amin S, Hasnain S, Batool Z, Mughal A. Knowledge, attitude and practices regarding blood donation among medical students of a private medical college, Lahore. J Akhtar Saeed Med Dent Coll. 2023;5(4):232-242. https://doi.org/10.51127/jamdc5i4oa06.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.54393/pbmj.v7i04.1068",
+      "expected_title": "Exploring Blood Donation: Perspectives among Undergraduate Students in Peshawar, Pakistan",
+      "crossref_title": "Exploring Blood Donation: Perspectives among Undergraduate Students in Peshawar, Pakistan",
+      "manuscript_reference": "4. Zahir S, Khan K, Atif M, Khan W, Khan H, Khan I, et al. Exploring blood donation: perspectives among undergraduate students in Peshawar, Pakistan. Pak Biomed J. 2024;7(4):18-23. https://doi.org/10.54393/pbmj.v7i04.1068.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.62118/jmmc.v15i1.465",
+      "expected_title": "Blood Donation awareness and implementation among Undergraduate Medical Students of Sindh, Pakistan",
+      "crossref_title": "Blood Donation awareness and implementation among Undergraduate Medical Students of Sindh, Pakistan.",
+      "manuscript_reference": "5. Bhatti KA, Fatima D, Shaikh H, Gul F, Qazi N, Goswami B. Blood donation awareness and implementation among undergraduate medical students of Sindh, Pakistan. JMMC. 2024;15(1):35-39. https://doi.org/10.62118/jmmc.v15i1.465.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.12669/pjms.40.10.8803",
+      "expected_title": "Effect of educational interventions addressing blood groups and donation aspects on the knowledge and attitude of allied health sciences students",
+      "crossref_title": "Effect of educational interventions addressing blood groups and donation aspects on the knowledge and attitude of allied health sciences students",
+      "manuscript_reference": "6. Saqlain N, Habib H, Riaz S, Hareem S. Effect of educational interventions addressing blood groups and donation aspects on the knowledge and attitude of allied health sciences students. Pak J Med Sci. 2024;40(10):2261-2266. https://doi.org/10.12669/pjms.40.10.8803.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.2147/jbm.s446697",
+      "expected_title": "Blood Donation: Fears and Myths in Healthcare Workers of the Future",
+      "crossref_title": "Blood Donation: Fears and Myths in Healthcare Workers of the Future",
+      "manuscript_reference": "7. Arshad M, Ellahi A, Ahmed F, Usman J, Khan SA. Blood donation: fears and myths in healthcare workers of the future. J Blood Med. 2024;15:487-493. https://doi.org/10.2147/JBM.S446697.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.71000/faq39r22",
+      "expected_title": "Examining Undergraduate Students' Awareness, Attitudes, and Actions Toward Voluntary Blood Donation",
+      "crossref_title": "EXAMINING UNDERGRADUATE STUDENTS’ AWARENESS, ATTITUDES, AND ACTIONS TOWARD VOLUNTARY BLOOD DONATION",
+      "manuscript_reference": "8. Chauhan A, Abu Anas, Nadeem F, Nisa WT, Zahid J. Examining undergraduate students' awareness, attitudes, and actions toward voluntary blood donation. Insights J Health Rehabil. 2025;3(3):129-137. https://doi.org/10.71000/faq39r22.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.62134/khatamuni.93",
+      "expected_title": "Perception and Practices of University Students towards Blood Donation in Lahore Pakistan",
+      "crossref_title": "Perception and Practices of University Students towards Blood Donation in Lahore Pakistan",
+      "manuscript_reference": "9. Khursheed MSY, Butt NI, Mushtaq MM, Khizar I, Waris B, Mumtaz A, et al. Perception and practices of university students towards blood donation in Lahore Pakistan. Afghanistan J Basic Med Sci. 2025;2(2):152-157. https://doi.org/10.62134/khatamuni.93.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.52131/pjhss.2025.v13i4.2998",
+      "expected_title": "Knowledge, Attitudes, and Practices toward Blood Donation among University Students in Rawalpindi",
+      "crossref_title": "Knowledge, Attitudes, and Practices toward Blood Donation among University Students in Rawalpindi",
+      "manuscript_reference": "10. Sohail A, Yaqoob M, Sohail A, Akhter J. Knowledge, attitudes, and practices toward blood donation among university students in Rawalpindi. Pak J Humanit Soc Sci. 2025;13(4):26-34. https://doi.org/10.52131/pjhss.2025.v13i4.2998.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.37939/jnah.v4i01.178",
+      "expected_title": "Knowledge, Attitude and Practice of Blood Donation among Medical Students",
+      "crossref_title": "KNOWLEDGE, ATTITUDE AND PRACTICE OF BLOOD DONATION AMONG MEDICAL STUDENTS",
+      "manuscript_reference": "11. Khan K, Nadeem S, Mughal A, Cheema N, Yousaf M, Tariq A. Knowledge, attitude and practice of blood donation among medical students. J Nurs Allied Health. 2026;4(1):32-36. https://doi.org/10.37939/jnah.v4i01.178.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.53808/kus.2022.icstem4ir.0056-se",
+      "expected_title": "Knowledge, Attitude, and Practice towards Voluntary Blood Donation and Associate Factors among Khulna University Students",
+      "crossref_title": "KNOWLEDGE, ATTITUDE, AND PRACTICE TOWARDS VOLUNTARY BLOOD DONATION AND ASSOCIATE FACTORS AMONG KHULNA UNIVERSITY STUDENTS",
+      "manuscript_reference": "12. Islam KN, Pollob SMAI, Sarkar NK, Rana S, Khan MS. Knowledge, attitude, and practice towards voluntary blood donation and associate factors among Khulna University students. Khulna Univ Stud. 2022:158-174. https://doi.org/10.53808/kus.2022.icstem4ir.0056-se.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.18203/2394-6040.ijcmph20233784",
+      "expected_title": "Barriers of blood donation practices during the pandemic- KAP study on voluntary blood donation during the COVID-19 pandemic among undergraduate students in Karnataka",
+      "crossref_title": "Barriers of blood donation practices during the pandemic- KAP study on voluntary blood donation during the COVID-19 pandemic among undergraduate students in Karnataka",
+      "manuscript_reference": "13. Kumar S, Thadigotla S, Lakshmisha S, Sullad SC, Shivani B, Taj S, et al. Barriers of blood donation practices during the pandemic: KAP study on voluntary blood donation during the COVID-19 pandemic among undergraduate students in Karnataka. Int J Community Med Public Health. 2023;10(12):4814-4819. https://doi.org/10.18203/2394-6040.ijcmph20233784.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.4103/jmms.jmms_104_22",
+      "expected_title": "Future Doctor's Perspective of Saving Lives through Blood Donation: A Cross-Sectional Study to Assess Knowledge, Attitude, and Blood Donation Practice among 2nd Year Medical Undergraduate Students",
+      "crossref_title": "Future Doctor’s Perspective of Saving Lives through Blood Donation: A Cross-Sectional Study to Assess Knowledge, Attitude, and Blood Donation Practice among 2nd Year Medical Undergraduate Students",
+      "manuscript_reference": "14. Ratnakar AV, Gosavi MA, Bhat PP, Chavan RY. Future doctor's perspective of saving lives through blood donation: a cross-sectional study to assess knowledge, attitude, and blood donation practice among 2nd year medical undergraduate students. J Mar Med Soc. 2023;25(Suppl 1):S69-S73. https://doi.org/10.4103/jmms.jmms_104_22.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    },
+    {
+      "doi": "10.1038/s41598-024-58284-4",
+      "expected_title": "Unveiling blood donation knowledge, attitude, and practices among 12,606 university students: a cross-sectional study across 16 countries",
+      "crossref_title": "Unveiling blood donation knowledge, attitude, and practices among 12,606 university students: a cross-sectional study across 16 countries",
+      "manuscript_reference": "15. Eltewacy NK, Ali HT, Owais TA, Alkanj S, EARG Collaborators, Elbahnasawy M, et al. Unveiling blood donation knowledge, attitude, and practices among 12,606 university students: a cross-sectional study across 16 countries. Sci Rep. 2024;14(1):8219. https://doi.org/10.1038/s41598-024-58284-4.",
+      "handle_valid": true,
+      "crossref_valid": true,
+      "title_similarity": 1.0,
+      "title_match": true,
+      "manuscript_doi_unique": true,
+      "manuscript_title_match": true,
+      "metadata_checks": {
+        "year": true,
+        "volume": true,
+        "issue": true,
+        "page_or_article": true
+      },
+      "author_style_valid": true,
+      "status": "ok"
+    }
+  ],
+  "who_reference": {
+    "url": "https://iris.who.int/handle/10665/356165",
+    "status_code": 200,
+    "manuscript_reference": "1. World Health Organization. Global status report on blood safety and availability 2021. Geneva: World Health Organization; 2022. https://iris.who.int/handle/10665/356165 (accessed 26 July 2026).",
+    "valid": true
+  },
+  "scope_note": "PASS verifies DOI/URL resolution, title identity, manuscript DOI-title pairing, available Crossref year/volume/issue/page fields, and Vancouver author truncation. It does not establish that every source proves every manuscript claim.",
+  "all_valid": true
+}

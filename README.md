@@ -47,6 +47,14 @@ This is the main final file. It contains:
 
 This is the recommended version to use after the original manuscript's publication blockers are resolved. Its comparison section has the most complete discussion, natural academic flow, clear limitations, and careful interpretation of the evidence. It was regenerated after the final wording corrections.
 
+## EMHJ Concise Version
+
+[Open the separate EMHJ-formatted concise manuscript](research_workspace/outputs/abstract%20research%20-%20CONCISE%20JOURNAL%20-%20EMHJ.docx)
+
+[Read its editable Markdown source](research_workspace/outputs/abstract%20research%20-%20CONCISE%20JOURNAL%20-%20EMHJ.md)
+
+This separate file follows the 2026 Eastern Mediterranean Health Journal guidance for original research: a title of no more than 15 words, a structured abstract of no more than 250 words, a main text of no more than 3000 words, Times New Roman 12 point, double spacing, a single column, A4 pages, no more than five tables and figures, italic parenthetical Vancouver citations, and one numbered reference list on a separate page. It contains an explicit `Comparison with recent studies` subsection, 3 tables, 0 figures, 15 consolidated references, and one Word `References` heading. Microsoft Word pagination found 14 populated pages and no blank pages. The existing Concise Journal file was retained unchanged.
+
 ## Alternative Writing Styles
 
 The following files contain the same study body, tables, media, and verified comparator references. The original body is preserved. Its original reference section was normalized and then followed by the recent comparator references; the comparison section differs by writing style.
@@ -76,6 +84,10 @@ The old first-draft Word file was removed so it cannot be confused with the chec
 [See the final DOCX integrity check](research_workspace/metadata/final_docx_integrity_report.md)
 
 [See the final independent critical review](research_workspace/metadata/final_critical_review.md)
+
+[See the EMHJ format and pagination review](research_workspace/metadata/emhj_format_review.md)
+
+[See the EMHJ reference verification](research_workspace/metadata/emhj_reference_verification.md)
 
 [See the DOI Handle and Crossref verification report](research_workspace/metadata/doi_verification_report.json)
 
@@ -137,7 +149,7 @@ All studies were published within the last 4 years, using the prespecified cutof
 - DOI links are clickable and checkable online.
 - The original Word file itself was not edited.
 - In generated files, original body paragraphs, tables, and media are preserved; the original reference section is normalized rather than copied verbatim.
-- All 13 DOI records were checked again against DOI Handle and Crossref.
+- All 13 comparator DOI records were checked again against DOI Handle and Crossref; this verifies reference identity and title matching rather than independently proving every cited claim.
 - Every DOI title matched the title of the cited paper.
 - Journal volume, issue, page, or article-number details were added where available.
 - The original Javaeed et al. reference was completed with article number `e7733` and DOI `10.7759/cureus.7733`; original references 2 and 3 were placed in the order indicated by the source citations.
