@@ -12,7 +12,7 @@ from docx.oxml.ns import qn
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "abstract research.docx"
-COMPARISON = ROOT / "research_workspace" / "outputs" / "comparative_discussion.md"
+COMPARISON = ROOT / "research_workspace" / "outputs" / "comparative_discussion - REFERENCES CORRECTED.md"
 OUT = ROOT / "research_workspace" / "outputs" / "abstract research - compared FINAL.docx"
 
 ORIGINAL_REFERENCES = [
@@ -160,11 +160,11 @@ def get_recent_references(markdown: str) -> list[str]:
 
 def add_final_references(doc: Document, markdown: str, fallback_markdown: str = "") -> None:
     doc.add_heading("References", level=1)
-    doc.add_heading("Original Source References", level=2)
-    for reference in ORIGINAL_REFERENCES:
-        add_paragraph_with_links(doc, reference)
-    doc.add_heading("Recent Comparator Study References", level=2)
+    for number, reference in enumerate(ORIGINAL_REFERENCES, 1):
+        add_paragraph_with_links(doc, f"{number}. {reference}")
     references = get_recent_references(markdown) or get_recent_references(fallback_markdown)
+    if [int(re.match(r"^(\d+)\. ", ref).group(1)) for ref in references] != list(range(5, 18)):
+        raise ValueError("Comparison references must be numbered 5–17 in first-use order")
     for reference in references:
         add_paragraph_with_links(doc, reference)
 
@@ -181,6 +181,31 @@ def main() -> None:
     fallback_markdown = COMPARISON.read_text(encoding="utf-8")
     doc = Document(SOURCE)
     remove_original_reference_section(doc)
+    # The source calls an unidentified study the "parent article". Its 61.67%
+    # male figure does not match the cited Javaeed study; use the supported
+    # gender comparison from the first Lahore comparator instead.
+    for paragraph in doc.paragraphs:
+        if "parent article where males predominated" in paragraph.text:
+            for run in paragraph.runs:
+                run.text = run.text.replace(
+                    "This mirrors findings in the parent article where males predominated (61.67%) and had higher donation rates",
+                    "This is consistent with the gender association reported among Lahore medical students [5]",
+                )
+        if "parent article's call" in paragraph.text:
+            for run in paragraph.runs:
+                run.text = run.text.replace(
+                    "align with the parent article's call for targeted programs",
+                    "align with the call for targeted programs [5]",
+                )
+        if "While comparing the perception of donation interval their 45%" in paragraph.text:
+            paragraph.runs[0].text = (
+                "Among medical students in Lahore, 28.1% had donated despite 80% reporting "
+                "a positive attitude [5]. In our sample, 32% reported previous donation. "
+                "Fear of needles and health concerns may contribute to the gap between "
+                "supportive attitudes and donation, but their effects were not tested here."
+            )
+            for run in paragraph.runs[1:]:
+                run.text = ""
     paragraph = doc.add_paragraph()
     paragraph.add_run().add_break(WD_BREAK.PAGE)
     add_markdown_without_references(doc, markdown)

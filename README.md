@@ -40,6 +40,8 @@ This is the main final file. It contains:
 - Gaps found during review.
 - References at the end.
 - Clickable DOI links in the references.
+- One continuous numbered reference list (1–17): the four introduction sources followed by 13 comparator studies, each cited by its matching number. Comparator numbering follows first appearance in each version.
+- Unidentified "parent article" language in the inherited discussion has been replaced with a sourced comparison; the unsupported 61.67% figure was removed.
 
 ## Recommended Submission Version
 
@@ -53,11 +55,11 @@ This is the recommended version to use after the original manuscript's publicati
 
 [Read its editable Markdown source](research_workspace/outputs/abstract%20research%20-%20CONCISE%20JOURNAL%20-%20EMHJ.md)
 
-This separate file follows the 2026 Eastern Mediterranean Health Journal guidance for original research: a title of no more than 15 words, a structured abstract of no more than 250 words, a main text of no more than 3000 words, Times New Roman 12 point, double spacing, a single column, A4 pages, no more than five tables and figures, italic parenthetical Vancouver citations, and one numbered reference list on a separate page. It contains an explicit `Comparison with recent studies` subsection, 3 tables, 0 figures, 15 consolidated references, and one Word `References` heading. Microsoft Word pagination found 14 populated pages and no blank pages. The existing Concise Journal file was retained unchanged.
+This separate file follows the 2026 Eastern Mediterranean Health Journal guidance for original research: a title of no more than 15 words, a structured abstract of no more than 250 words, a main text of no more than 3000 words, Times New Roman 12 point, double spacing, a single column, A4 pages, no more than five tables and figures, italic parenthetical Vancouver citations, and one numbered reference list on a separate page. It contains an explicit `Comparison with recent studies` subsection, 3 tables, 0 figures, 15 consolidated references, and one Word `References` heading. Microsoft Word pagination found 14 populated pages and no blank pages. This is a separate rewritten journal manuscript with its own 1–15 reference sequence.
 
 ## Alternative Writing Styles
 
-The following files contain the same study body, tables, media, and verified comparator references. The original body is preserved. Its original reference section was normalized and then followed by the recent comparator references; the comparison section differs by writing style.
+The following files contain the same source study, tables, media, and verified comparator references. Three source-discussion paragraphs were corrected to remove an unidentified study claim and supply a numbered, supported comparison. The original reference section was replaced by a single list numbered 1–17; the comparison section differs by writing style.
 
 [Natural academic version](research_workspace/outputs/abstract%20research%20-%20NATURAL%20ACADEMIC.docx)
 
@@ -77,7 +79,9 @@ The old first-draft Word file was removed so it cannot be confused with the chec
 
 ## Other Useful Files
 
-[Read the comparison section only](research_workspace/outputs/comparative_discussion.md)
+[Read the corrected comparison section](research_workspace/outputs/comparative_discussion%20-%20REFERENCES%20CORRECTED.md)
+
+[Read the corrected Natural Academic comparison](research_workspace/outputs/comparative_discussion_natural_academic%20-%20REFERENCES%20CORRECTED.md)
 
 [See the final requirements check](research_workspace/metadata/requirements_review.md)
 
@@ -148,15 +152,15 @@ All studies were published within the last 4 years, using the prespecified cutof
 - References are at the end.
 - DOI links are clickable and checkable online.
 - The original Word file itself was not edited.
-- In generated files, original body paragraphs, tables, and media are preserved; the original reference section is normalized rather than copied verbatim.
+- In generated files, original tables and media are preserved; three original discussion paragraphs were adjusted to remove unsupported comparison wording. The original reference section is normalized into one numbered list.
 - All 13 comparator DOI records were checked again against DOI Handle and Crossref; this verifies reference identity and title matching rather than independently proving every cited claim.
 - Every DOI title matched the title of the cited paper.
 - Journal volume, issue, page, or article-number details were added where available.
 - The original Javaeed et al. reference was completed with article number `e7733` and DOI `10.7759/cureus.7733`; original references 2 and 3 were placed in the order indicated by the source citations.
 - The exact four-year cutoff used in the final audit was 12 July 2022.
 - The earliest selected paper was published on 18 October 2022.
-- All four regenerated DOCX files passed the final integrity check.
-- Each regenerated DOCX has the comparison section, final references, all 13 comparator DOI links exactly once, and the corrected Javaeed et al. DOI in the original references.
+- All four regenerated DOCX files passed the updated citation and document integrity check (`python research_workspace/final_docx_integrity_check.py`).
+- Each regenerated DOCX has the comparison section, 17 uniquely numbered references, all 13 comparator DOI links exactly once, and the corrected Javaeed et al. DOI in the original references.
 - The final comparison text was checked to remove stale wording flagged during critical review.
 - The recommended Natural Academic document was proofread for clarity, grammar, cautious interpretation, and academic flow.
 

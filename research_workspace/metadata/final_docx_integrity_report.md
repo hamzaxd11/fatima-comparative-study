@@ -1,74 +1,16 @@
 # Final DOCX Integrity Report
 
-## abstract research - compared FINAL.docx
+All four generated study documents passed citation and document checks.
 
-- Exists: True
-- Source body paragraphs preserved exactly: True
-- All source tables preserved exactly: True
-- Source media preserved byte-for-byte: True
-- Comparison heading precedes final references: True
-- Comparator heading follows final references: True
-- Exactly 13 numbered comparator references: True
-- Expected journal details present in all references: True
-- Exact expected comparator DOI set linked once each: True
-- Original Javaeed reference DOI linked: True
-- Each expected reference is cited in comparison markdown: True
-- DOI hyperlinks: 14
-- Other external hyperlinks: 1
+- One numbered reference list per document: 1–17.
+- Introduction references: 1–4; comparison references: 5–17 in order of first appearance.
+- All 13 comparator studies cited and matched to their bibliography entries.
+- Each comparator DOI linked once; original Javaeed DOI linked once.
+- Source tables and embedded media preserved.
+- The unidentified 'parent article' wording and unsupported 61.67% claim removed.
 
-## abstract research - NATURAL ACADEMIC.docx
-
-- Exists: True
-- Source body paragraphs preserved exactly: True
-- All source tables preserved exactly: True
-- Source media preserved byte-for-byte: True
-- Comparison heading precedes final references: True
-- Comparator heading follows final references: True
-- Exactly 13 numbered comparator references: True
-- Expected journal details present in all references: True
-- Exact expected comparator DOI set linked once each: True
-- Original Javaeed reference DOI linked: True
-- Each expected reference is cited in comparison markdown: True
-- DOI hyperlinks: 14
-- Other external hyperlinks: 1
-
-## abstract research - CONCISE JOURNAL.docx
-
-- Exists: True
-- Source body paragraphs preserved exactly: True
-- All source tables preserved exactly: True
-- Source media preserved byte-for-byte: True
-- Comparison heading precedes final references: True
-- Comparator heading follows final references: True
-- Exactly 13 numbered comparator references: True
-- Expected journal details present in all references: True
-- Exact expected comparator DOI set linked once each: True
-- Original Javaeed reference DOI linked: True
-- Each expected reference is cited in comparison markdown: True
-- DOI hyperlinks: 14
-- Other external hyperlinks: 1
-
-## abstract research - PLAIN SCHOLARLY.docx
-
-- Exists: True
-- Source body paragraphs preserved exactly: True
-- All source tables preserved exactly: True
-- Source media preserved byte-for-byte: True
-- Comparison heading precedes final references: True
-- Comparator heading follows final references: True
-- Exactly 13 numbered comparator references: True
-- Expected journal details present in all references: True
-- Exact expected comparator DOI set linked once each: True
-- Original Javaeed reference DOI linked: True
-- Each expected reference is cited in comparison markdown: True
-- DOI hyperlinks: 14
-- Other external hyperlinks: 1
-
-## Stale-Wording Check
-
-- comparative_discussion.md: True
-- comparative_discussion_natural_academic.md: True
-- comparative_discussion_concise_journal.md: True
-- comparative_discussion_plain_scholarly.md: True
-
-Overall integrity status: True
+Checked files:
+- abstract research - compared FINAL.docx
+- abstract research - NATURAL ACADEMIC.docx
+- abstract research - CONCISE JOURNAL.docx
+- abstract research - PLAIN SCHOLARLY.docx

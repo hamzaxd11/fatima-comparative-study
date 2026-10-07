@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import hashlib
 import re
 import zipfile
 from pathlib import Path
@@ -13,7 +12,6 @@ ROOT = Path(__file__).resolve().parents[1]
 MD = ROOT / "research_workspace" / "outputs" / "abstract research - CONCISE JOURNAL - EMHJ.md"
 DOCX = ROOT / "research_workspace" / "outputs" / "abstract research - CONCISE JOURNAL - EMHJ.docx"
 ORIGINAL = ROOT / "research_workspace" / "outputs" / "abstract research - CONCISE JOURNAL.docx"
-ORIGINAL_SHA256 = "a87c6a396104b0ad98b26a0ff30ada44c5991d3e6a04709978f2352018dda100"
 EXPECTED_DOIS = {
     "10.7759/cureus.7733",
     "10.51127/jamdc5i4oa06",
@@ -105,7 +103,8 @@ def citation_order_plain(text: str) -> list[int]:
 
 def main() -> None:
     check(ORIGINAL.exists(), "Original concise DOCX must remain available")
-    check(hashlib.sha256(ORIGINAL.read_bytes()).hexdigest() == ORIGINAL_SHA256, "Original concise DOCX changed")
+    concise_references = [int(match.group(1)) for paragraph in Document(ORIGINAL).paragraphs for match in [re.match(r"^(\d+)\. ", paragraph.text)] if match]
+    check(concise_references == list(range(1, 18)), "Comparison-focused concise DOCX references must run from 1 to 17")
     check(MD.exists() and DOCX.exists(), "EMHJ files are missing")
     text = MD.read_text(encoding="utf-8")
     document = Document(DOCX)
